@@ -814,7 +814,7 @@
       <a href="#" onclick="resetAll(); return false;" lang="en">Start over</a>
       <a href="#" onclick="resetAll(); return false;" lang="es">Empezar de nuevo</a>
     </div>
-    <div style="margin-top:8px;color:#c7c7cc;font-size:10px;">v2026-12-23a</div>
+    <div style="margin-top:8px;color:#c7c7cc;font-size:10px;">v2026-12-23b</div>
   </div>
 
 </div>
@@ -1259,17 +1259,18 @@ async function tryGenerateSignedHandbook() {
 // underline a fixed distance below the top of a fresh final page, so ESIGN_LINE_Y is stable
 // across documents and survives the docx→PDF (Pages) conversion.
 const ESIGN_LINE_Y = 626;
-async function stampEsignOnPage(pdfDoc, page, font, s, termsText) {
-  const { rgb } = PDFLib;
+// `at`: a document whose underline sits elsewhere says so (the arbitration agreement since 12-23-2026).
+async function stampEsignOnPage(pdfDoc, page, font, s, termsText, at = {}) {
+  const { rgb } = PDFLib, lineY = at.y || ESIGN_LINE_Y;
   if (!s['signature-data'] || !page) return;
   try {
     const sigImg = await pdfDoc.embedPng(dataUrlToUint8Array(s['signature-data']));
     const targetW = 170, r = targetW / sigImg.width, h = sigImg.height * r;
-    page.drawImage(sigImg, { x: 80, y: ESIGN_LINE_Y, width: targetW, height: h });
-    page.drawText(new Date().toLocaleDateString('en-US'), { x: 360, y: ESIGN_LINE_Y + 6, size: 11, font });
+    page.drawImage(sigImg, { x: 80, y: lineY, width: targetW, height: h });
+    page.drawText(new Date().toLocaleDateString('en-US'), { x: at.dateX || 360, y: lineY + (at.y ? 3 : 6), size: 11, font });
     // Optional per-hire confirmed-terms line, drawn below the signature labels (clear space).
     if (termsText) {
-      page.drawText(termsText, { x: 80, y: ESIGN_LINE_Y - 48, size: 9, font, color: rgb(0.1, 0.1, 0.1) });
+      page.drawText(termsText, { x: 80, y: lineY - 48, size: 9, font, color: rgb(0.1, 0.1, 0.1) });
     }
   } catch (e) { console.warn('e-sign stamp failed:', e); }
 }
@@ -1661,7 +1662,7 @@ async function generateConsolidatedPdf() {
     // esign: true → this document has an esignBlock signature page (from the generator); after
     // merging, stamp the employee's e-signature directly on that document's own signature line.
     const companions = [
-      { ackKey: 'ack-arbitration', file: (s['lang'] === 'es') ? '03_Arbitration_ES.pdf' : '02_Arbitration_EN.pdf', label: 'MUTUAL ARBITRATION AGREEMENT', esign: true },
+      { ackKey: 'ack-arbitration', file: (s['lang'] === 'es') ? '03_Arbitration_ES.pdf' : '02_Arbitration_EN.pdf', label: 'MUTUAL ARBITRATION AGREEMENT', esign: true, at: { y: 617, dateX: 400 } },
       { ackKey: 'ack-offer',  file: (s['lang'] === 'es') ? '09_Offer_Letter_ES.pdf' : '04_Offer_Letter.pdf', label: 'AT-WILL OFFER LETTER', esign: true },
       { ackKey: 'ack-forms',  file: '05_New_Hire_Forms_EN_ES.pdf',  label: 'NEW HIRE FORMS & WAGE NOTICE' },
       { ackKey: 'ack-pto',    file: (s['lang'] === 'es') ? '10_PTO_Vacation_Policy_ES.pdf' : '06_PTO_Vacation_Policy.pdf', label: 'PTO / VACATION POLICY' },
@@ -1694,7 +1695,7 @@ async function generateConsolidatedPdf() {
                   + (isFinite(pr) ? '  ·  Pay: $' + pr.toFixed(2) + '/hr (OT $' + (pr * 1.5).toFixed(2) + ')' : '')
                   + (s['hire-startdate'] ? '  ·  Start: ' + s['hire-startdate'] : '');
           }
-          await stampEsignOnPage(out, pages[pages.length - 1], font, s, terms);
+          await stampEsignOnPage(out, pages[pages.length - 1], font, s, terms, c.at);
         }
       } catch (err) {
         console.warn('Could not append companion doc ' + c.file + ':', err);
