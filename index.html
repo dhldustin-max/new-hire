@@ -4,6 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>New Hire Welcome</title>
+<!-- This page may ask nobody anything but itself and, with a link from the hub, the two doors for signed papers (DOORS below) -->
+<meta http-equiv="Content-Security-Policy" content="connect-src 'self' https://new-hire-papers.pages.dev https://new-hire-papers-demo.pages.dev">
 <style>
   :root { color-scheme: light; }
   * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -453,8 +455,8 @@
     <div class="wizard-progress">
       <div class="step active" data-step="1"><span class="step-num">1</span><span class="step-label" lang="en">Info</span><span class="step-label" lang="es">Info</span></div>
       <div class="step" data-step="2"><span class="step-num">2</span><span class="step-label" lang="en">Contact</span><span class="step-label" lang="es">Contacto</span></div>
-      <div class="step" data-step="4"><span class="step-num">3</span><span class="step-label" lang="en">Selfie</span><span class="step-label" lang="es">Selfie</span></div>
-      <div class="step" data-step="5"><span class="step-num">4</span><span class="step-label" lang="en">Docs</span><span class="step-label" lang="es">Docs</span></div>
+      <div class="step" data-step="4" data-nolink><span class="step-num">3</span><span class="step-label" lang="en">Selfie</span><span class="step-label" lang="es">Selfie</span></div>
+      <div class="step" data-step="5"><span class="step-num">4</span><span class="step-label" lang="en" data-nolink>Docs</span><span class="step-label" lang="es" data-nolink>Docs</span><span class="step-label" lang="en" data-link hidden>Read</span><span class="step-label" lang="es" data-link hidden>Leer</span></div>
       <div class="step" data-step="6"><span class="step-num">5</span><span class="step-label" lang="en">Sign</span><span class="step-label" lang="es">Firma</span></div>
       <div class="step" data-step="7"><span class="step-num">6</span><span class="step-label" lang="en">Done</span><span class="step-label" lang="es">Listo</span></div>
     </div>
@@ -474,11 +476,17 @@
       <div class="card" style="border-left:4px solid #6366f1;background:#f5f3ff;">
         <h4 lang="en" style="color:#3730a3;">🔒 Your privacy</h4>
         <h4 lang="es" style="color:#3730a3;">🔒 Tu privacidad</h4>
-        <p lang="en" style="font-size:12.5px;color:#1f2937;line-height:1.55;">
+        <p data-nolink lang="en" style="font-size:12.5px;color:#1f2937;line-height:1.55;">
           What we collect (your name, date of birth, phone, photos of your ID and work-authorization documents, selfie, signature, signed tax forms, and an emergency contact if you name one) is used only to hire you — for I-9 verification, payroll setup, and identity confirmation — by <b>your store's operating company</b>. Everything stays <b>on this device</b>; at the last step you save the finished PDF packet to your phone and <b>hand it to your manager</b> (nothing is uploaded to any server or file-sharing site). After you confirm you saved it, <b>the photos, signature and emergency contact are erased from this device.</b> Your store keeps its copy only as long as needed for hiring and legal record-keeping. You can request access to or deletion of your data at any time via your manager (CCPA/CPRA rights). By continuing, you confirm you've read this.
         </p>
-        <p lang="es" style="font-size:12.5px;color:#1f2937;line-height:1.55;">
+        <p data-nolink lang="es" style="font-size:12.5px;color:#1f2937;line-height:1.55;">
           Lo que recopilamos (tu nombre, fecha de nacimiento, teléfono, fotos de tu identificación y documentos de autorización de trabajo, selfie, firma, formularios fiscales firmados y un contacto de emergencia si das uno) se usa solo para contratarte — verificación I-9, nómina y confirmación de identidad — por <b>la compañía operadora de tu tienda</b>. Todo permanece <b>en este dispositivo</b>; en el último paso guardas el PDF terminado en tu teléfono y <b>se lo entregas a tu gerente</b> (nada se sube a ningún servidor ni sitio de archivos). Tras confirmar que lo guardaste, <b>las fotos, la firma y el contacto de emergencia se borran de este dispositivo.</b> Tu tienda conserva su copia solo el tiempo necesario para la contratación y los registros legales. Puedes pedir acceso o eliminación de tus datos en cualquier momento a través de tu gerente (derechos CCPA/CPRA). Al continuar, confirmas que has leído esto.
+        </p>
+        <p data-link hidden lang="en" style="font-size:12.5px;color:#1f2937;line-height:1.55;">
+          What we ask here (your name, phone, date of birth, signature, and an emergency contact if you name one) is used only to hire you, by <b>your store's operating company</b>. When you tap “Send my papers”, your signed papers go straight into <b>a locked folder that only the owner can open</b>. Your manager sees that they are in, whom to call in an emergency, and, if you are under 18, that you need a work permit. Your <b>date of birth stays on this phone</b>: the papers only say “18 or over” or “under 18”. We do <b>not</b> ask for your ID, your Social Security number or your tax forms here. After sending, everything you typed is <b>erased from this phone</b>. Your store keeps its copy only as long as needed for hiring and legal record-keeping. You can ask to see or delete your data at any time via your manager (CCPA/CPRA rights). By continuing, you confirm you've read this.
+        </p>
+        <p data-link hidden lang="es" style="font-size:12.5px;color:#1f2937;line-height:1.55;">
+          Lo que pedimos aquí (tu nombre, teléfono, fecha de nacimiento, firma y un contacto de emergencia si das uno) se usa solo para contratarte, por <b>la compañía operadora de tu tienda</b>. Cuando tocas “Enviar mis papeles”, tus papeles firmados van directo a <b>una carpeta con llave que solo el dueño puede abrir</b>. Tu gerente ve que ya llegaron, a quién llamar en una emergencia y, si eres menor de 18, que necesitas un permiso de trabajo. Tu <b>fecha de nacimiento se queda en este teléfono</b>: los papeles solo dicen “18 años o más” o “menor de 18”. Aquí <b>no</b> te pedimos tu identificación, tu número de Seguro Social ni tus formularios de impuestos. Después de enviar, todo lo que escribiste <b>se borra de este teléfono</b>. Tu tienda conserva su copia solo el tiempo necesario para la contratación y los registros legales. Puedes pedir ver o borrar tus datos en cualquier momento a través de tu gerente (derechos CCPA/CPRA). Al continuar, confirmas que has leído esto.
         </p>
       </div>
 
@@ -504,7 +512,7 @@
           <label for="hire-dob" lang="es">Fecha de nacimiento</label>
           <input id="hire-dob" type="date" max="2020-01-01" />
         </div>
-        <div class="field">
+        <div class="field" data-nolink>
           <label for="hire-startdate" lang="en">Start date</label>
           <label for="hire-startdate" lang="es">Fecha de inicio</label>
           <input id="hire-startdate" type="date" />
@@ -526,11 +534,21 @@
           <div class="ro-label" lang="en">Role</div><div class="ro-label" lang="es">Rol</div>
           <div class="ro-value" id="ro-role">—</div>
         </div>
-        <div class="field-readonly">
+        <div class="field-readonly" data-link hidden>
+          <div class="ro-label" lang="en">Pay</div><div class="ro-label" lang="es">Pago</div>
+          <div class="ro-value" id="ro-pay">—</div>
+        </div>
+        <div class="field-readonly" data-link hidden>
+          <div class="ro-label" lang="en">First day</div><div class="ro-label" lang="es">Primer día</div>
+          <div class="ro-value" id="ro-start">—</div>
+        </div>
+        <p data-link hidden lang="en">Is something here not right? Stop here and tell your manager: they can send you a new link.</p>
+        <p data-link hidden lang="es">¿Algo aquí no está bien? No sigas y avísale a tu gerente: puede enviarte un enlace nuevo.</p>
+        <div class="field-readonly" data-nolink>
           <div class="ro-label" lang="en">Manager</div><div class="ro-label" lang="es">Gerente</div>
           <div class="ro-value" id="ro-manager">—</div>
         </div>
-        <div class="field-readonly">
+        <div class="field-readonly" data-nolink>
           <div class="ro-label" lang="en">Buddy / Trainer</div><div class="ro-label" lang="es">Buddy / Entrenador</div>
           <div class="ro-value" id="ro-buddy">—</div>
         </div>
@@ -582,7 +600,7 @@
     </section>
 
     <!-- ============ PAGE 4: SELFIE ============ -->
-    <section class="wizard-page" data-page="4" hidden>
+    <section class="wizard-page" data-page="4" data-nolink hidden>
       <div class="card">
         <h3 lang="en">📷 Take a selfie</h3>
         <h3 lang="es">📷 Toma un selfie</h3>
@@ -621,7 +639,7 @@
 
     <!-- ============ PAGE 5: DOCUMENTS ============ -->
     <section class="wizard-page" data-page="5" hidden>
-      <div class="card">
+      <div class="card" data-nolink>
         <h3 lang="en">📋 Step 1 — Download tax forms, fill them out</h3>
         <h3 lang="es">📋 Paso 1 — Descarga formularios fiscales, llénalos</h3>
         <p lang="en">Tap each form to download. Fill on your phone (PDF reader) or print → fill → photo. Then upload the signed copies in Step 2 below.</p>
@@ -671,7 +689,7 @@
           <span><b lang="en">I have read all of these</b><b lang="es">He leído todos estos</b></span></label>
       </div>
 
-      <div class="card" style="border-left:4px solid #d97706;background:#fffbeb;">
+      <div class="card" data-nolink style="border-left:4px solid #d97706;background:#fffbeb;">
         <h4 lang="en" style="color:#92400e;">⚠️ Federal I-9 reminder</h4>
         <h4 lang="es" style="color:#92400e;">⚠️ Recordatorio Federal I-9</h4>
         <p lang="en" style="font-size:12.5px;color:#78350f;line-height:1.55;">
@@ -682,7 +700,7 @@
         </p>
       </div>
 
-      <div class="card">
+      <div class="card" data-nolink>
         <h3 lang="en">📷 Step 2 — Capture documents</h3>
         <h3 lang="es">📷 Paso 2 — Captura documentos</h3>
         <p lang="en">Each card has 2 buttons: take a photo with your phone camera, or pick an existing file. Required: Photo ID front + back, SSN/work auth, signed tax forms.</p>
@@ -733,7 +751,26 @@
 
     <!-- ============ PAGE 7: DONE + SUBMIT ============ -->
     <section class="wizard-page" data-page="7" hidden>
-      <div class="done-hero">
+      <!-- with a link: sending, then how it went (showSend) -->
+      <div id="send-box" role="status" data-link hidden></div>
+      <div class="card" id="own-card" data-link hidden>
+        <h3 lang="en">Your own copy</h3>
+        <h3 lang="es">Tu propia copia</h3>
+        <p lang="en">Save it now if you want one: when you close this page, nothing of it stays on this phone.</p>
+        <p lang="es">Guárdala ahora si quieres una: cuando cierres esta página, no queda nada en este teléfono.</p>
+        <button class="btn-big" id="own-copy" onclick="saveOwnCopy()"><span lang="en">💾 Save my own copy</span><span lang="es">💾 Guardar mi copia</span></button>
+      </div>
+      <div class="card" id="day1-card" data-link hidden>
+        <h3 lang="en">On your first day</h3>
+        <h3 lang="es">En tu primer día</h3>
+        <ul class="verify-list">
+          <li id="day1-permit"><span class="v-check">•</span><span lang="en"><b>You are under 18: bring your work permit.</b> You cannot start without it.</span><span lang="es"><b>Eres menor de 18: trae tu permiso de trabajo.</b> No puedes empezar sin él.</span></li>
+          <li><span class="v-check">•</span><span><span lang="en">Bring your own original papers that show who you are and that you may work in the United States. You choose which ones.</span><span lang="es">Trae tus propios papeles originales que muestran quién eres y que puedes trabajar en Estados Unidos. Tú eliges cuáles.</span>
+            <a class="ack-card-pdf" href="https://www.uscis.gov/i-9-central/form-i-9-acceptable-documents" target="_blank" rel="noopener"><span lang="en">Which papers count →</span><span lang="es">Qué papeles sirven →</span></a></span></li>
+          <li><span class="v-check">•</span><span lang="en">There you sign one page with a pen and fill in your tax forms.</span><span lang="es">Ahí firmas una hoja con pluma y llenas tus formularios de impuestos.</span></li>
+        </ul>
+      </div>
+      <div class="done-hero" data-nolink>
         <div class="check">✅</div>
         <h2 lang="en">Almost done!</h2>
         <h2 lang="es">¡Casi listo!</h2>
@@ -741,19 +778,19 @@
         <p lang="es">Revisa lo que tenemos, luego envía.</p>
       </div>
 
-      <div class="card">
+      <div class="card" data-nolink>
         <h4 lang="en">What we'll send</h4>
         <h4 lang="es">Lo que enviaremos</h4>
         <ul class="verify-list" id="verify-list"></ul>
       </div>
 
-      <div class="card">
+      <div class="card" data-nolink>
         <h4 lang="en">Photo review</h4>
         <h4 lang="es">Revisión de fotos</h4>
         <div class="thumb-grid" id="thumb-grid"></div>
       </div>
 
-      <div class="card">
+      <div class="card" data-nolink>
         <h4 lang="en">Save your packet</h4>
         <h4 lang="es">Guarda tu paquete</h4>
         <p lang="en">Tap the button to save your completed packet as a PDF. Then <b>give it to your manager</b> — send it to them, or just bring your phone on Day 1. You do <b>not</b> need to email anyone.</p>
@@ -789,7 +826,7 @@
         <p lang="es">Una cosa más cuando empieces: una capacitación corta, <b>unos 30 minutos, pagados</b>, con el código QR de tu restaurante. Pregúntale a tu gerente.</p>
       </div>
 
-      <div class="card">
+      <div class="card" data-nolink>
         <h4 lang="en">Need help before Day 1?</h4>
         <h4 lang="es">¿Necesitas ayuda antes del Día 1?</h4>
         <p style="font-size:13.5px;color:#374151;line-height:1.7;">
@@ -813,11 +850,11 @@
   <div class="footer">
     <span lang="en">Each restaurant operates as its own LLC.</span>
     <span lang="es">Cada restaurante opera como su propio LLC.</span>
-    <div style="margin-top:6px;">
+    <div style="margin-top:6px;" id="start-over">
       <a href="#" onclick="resetAll(); return false;" lang="en">Start over</a>
       <a href="#" onclick="resetAll(); return false;" lang="es">Empezar de nuevo</a>
     </div>
-    <div style="margin-top:8px;font-size:10px;">v2026-12-24a</div>
+    <div style="margin-top:8px;font-size:10px;">v2026-12-24b</div>
   </div>
 
 </div>
@@ -1206,8 +1243,9 @@ function renderReadOnly() {
   document.getElementById('ro-store').textContent = store ? store.name : '—';
   const roleObj = ROLES[s["mgr_role"]];
   document.getElementById('ro-role').textContent = roleObj ? (lang === 'en' ? roleObj.en : roleObj.es) : (s["mgr_role"] || '—');
-  document.getElementById('ro-manager').textContent = s["mgr_manager"] || '—';
-  document.getElementById('ro-buddy').textContent = s["mgr_buddy"] || '—';
+  const put = (id, v) => { const el = document.getElementById(id); if (el) el.textContent = v || '—'; };
+  put('ro-manager', s["mgr_manager"]); put('ro-buddy', s["mgr_buddy"]);
+  if (LINK) { put('ro-pay', s["mgr_payRate"] && '$' + s["mgr_payRate"] + (lang === 'en' ? ' an hour' : ' por hora')); put('ro-start', s["hire-startdate"] && new Date(s["hire-startdate"] + 'T12:00').toLocaleDateString(lang, { weekday: 'short', month: 'short', day: 'numeric', year: 'numeric' })); }
 }
 
 // ============ WIZARD NAV ============
@@ -1216,8 +1254,8 @@ function getCurrentPage() {
   return Math.max(1, Math.min(TOTAL_PAGES, parseInt(s.page || '1', 10)));
 }
 
-// Page 3 asks about the person named on page 2: with nobody named there is nothing to ask.
-function pageFrom(n, step) { n += step; return n === 3 && !contactNamed(getState()) ? n + step : n; }
+// Page 3 asks about the person named on page 2: with nobody named there is nothing to ask. Page 4 is the selfie: not with a link.
+function pageFrom(n, step) { do n += step; while ((n === 3 && !contactNamed(getState())) || (n === 4 && LINK)); return n; }
 
 function showPage(n) {
   n = Math.max(1, Math.min(TOTAL_PAGES, n));
@@ -1232,7 +1270,9 @@ function showPage(n) {
   });
   document.getElementById('btn-back').disabled = (n === 1);
   const nextBtn = document.getElementById('btn-next');
-  if (n === TOTAL_PAGES) nextBtn.innerHTML = '<span lang="en">Done</span><span lang="es">Listo</span>';
+  document.querySelector('.wizard-nav').hidden = false; nextBtn.hidden = !!LINK && n === TOTAL_PAGES;
+  if (LINK && n === TOTAL_PAGES - 1) nextBtn.innerHTML = '<span lang="en">Send my papers</span><span lang="es">Enviar mis papeles</span>';
+  else if (n === TOTAL_PAGES) nextBtn.innerHTML = '<span lang="en">Done</span><span lang="es">Listo</span>';
   else if (n === TOTAL_PAGES - 1) nextBtn.innerHTML = '<span lang="en">Review →</span><span lang="es">Revisar →</span>';
   else nextBtn.innerHTML = '<span lang="en">Next →</span><span lang="es">Siguiente →</span>';
 
@@ -1251,6 +1291,7 @@ function goPrev() {
     alert(getLang() === 'en' ? 'This intake is complete and its data was erased. Tap "Start over" to begin a new one.' : 'Este proceso terminó y sus datos fueron borrados. Toca "Empezar de nuevo" para uno nuevo.');
     return;
   }
+  if (LINK && n === TOTAL_PAGES) { PACKET = null; SEND = ''; }   // something may be changed now: the file is made anew
   if (n > 1) showPage(pageFrom(n, -1));
 }
 async function goNext() {
@@ -1258,6 +1299,7 @@ async function goNext() {
   if (n < TOTAL_PAGES) {
     const missing = missingOn(n);
     if (missing) { showMissing(missing); return; }
+    if (LINK && n === TOTAL_PAGES - 1) return sendPapers();
     // Leaving the Sign page → try to embed signature into the handbook PDF
     if (n === 6) await tryGenerateSignedHandbook();
     showPage(pageFrom(n, 1));
@@ -1325,6 +1367,7 @@ async function generateSignedHandbook() {
       const resEs = await fetch(storeDocUrl(store, '08_Handbook_ES.pdf'));
       if (resEs.ok) { handbookBytes = await resEs.arrayBuffer(); handbookFile = '08_Handbook_ES.pdf'; }
     } catch (e) { /* fall through to English */ }
+    if (!handbookBytes && LINK) return null;   // a bad line is no reason to sign another paper than the one that was read: it is tried again
   }
   if (!handbookBytes) {
     try {
@@ -1366,7 +1409,7 @@ async function generateSignedHandbook() {
   // Render the summary pages in the employee's language (esLang set at the top of this function).
   const T = esLang ? {
     header: 'RECONOCIMIENTOS Y FIRMA DEL EMPLEADO',
-    name: 'Nombre', phone: 'Teléfono', dob: 'Fecha de nacimiento', start: 'Fecha de inicio', store: 'Restaurante',
+    name: 'Nombre', phone: 'Teléfono', dob: 'Fecha de nacimiento', age: 'Edad el primer día', over18: '18 años o más', under18: 'Menor de 18 años', start: 'Fecha de inicio', store: 'Restaurante',
     llc: 'LLC operadora', manager: 'Gerente', signedAt: 'Firmado el', zone: ' (hora de Los Ángeles)', notices: 'AVISOS Y FOLLETOS QUE HE LEÍDO', wageKo: 'Aviso salarial en coreano',
     wtpn: 'AVISO DE PREVENCIÓN DE ROBO DE SALARIOS (CA Labor Code 2810.5)',
     notProvided: '— (aún no proporcionado por el gerente)',
@@ -1376,7 +1419,7 @@ async function generateSignedHandbook() {
     viaApp: '(Firmado digitalmente mediante la aplicación de ingreso de nuevos empleados de la empresa)'
   } : {
     header: 'EMPLOYEE ACKNOWLEDGMENTS & SIGNATURE',
-    name: 'Name', phone: 'Phone', dob: 'Date of birth', start: 'Start date', store: 'Store',
+    name: 'Name', phone: 'Phone', dob: 'Date of birth', age: 'Age on first day', over18: '18 or over', under18: 'Under 18', start: 'Start date', store: 'Store',
     llc: 'Operating LLC', manager: 'Manager', signedAt: 'Signed at', zone: ' (Los Angeles time)', notices: 'NOTICES AND PAMPHLETS I HAVE READ', wageKo: 'Wage notice in Korean',
     wtpn: 'WAGE THEFT PREVENTION NOTICE (CA Labor Code 2810.5)',
     notProvided: '— (not yet provided by manager)',
@@ -1402,11 +1445,11 @@ async function generateSignedHandbook() {
   const fields = [
     [T.name,           s["hire-name"]      || '-'],
     [T.phone,          s["hire-phone"]     || '-'],
-    [T.dob,            s["hire-dob"]       || '-'],
+    LINK ? [T.age,     isMinor(s) ? T.under18 : T.over18] : [T.dob, s["hire-dob"] || '-'],   // with a link the birth date never leaves the phone
     [T.start,          s["hire-startdate"] || '-'],
     [T.store,          store.name],
     [T.llc,            store.legalEntity],
-    [T.manager,        s["mgr_manager"] || '-'],
+    ...(LINK ? [] : [[T.manager, s["mgr_manager"] || '-']]),
     [T.signedAt,       laTime(s['signature-at']) + T.zone]
   ];
   fields.forEach(([k, v]) => {
@@ -1695,96 +1738,8 @@ async function generateConsolidatedPdf() {
 
   if (contactDone(s)) await drawContactPage(out, font, fontBold, s, store);
 
-  // ============ COMPANION DOCUMENTS (arbitration, offer, forms, PTO, WVPP) ============
-  // Append the per-entity companion PDFs the employee acknowledged, so the manager gets the
-  // full signed set in one packet. The employee's acknowledgment + signature are recorded on
-  // the signed-handbook signature page above (which lists every acknowledged item).
-  if (store.entityFolder) {
-    // esign: true → this document has an esignBlock signature page (from the generator); after
-    // merging, stamp the employee's e-signature directly on that document's own signature line.
-    const companions = [
-      { ackKey: 'ack-arbitration', file: (s['lang'] === 'es') ? '03_Arbitration_ES.pdf' : '02_Arbitration_EN.pdf', label: 'MUTUAL ARBITRATION AGREEMENT', esign: true },
-      { ackKey: 'ack-offer',  file: (s['lang'] === 'es') ? '09_Offer_Letter_ES.pdf' : '04_Offer_Letter.pdf', label: 'AT-WILL OFFER LETTER', esign: true },
-      { ackKey: 'ack-forms',  file: '05_New_Hire_Forms_EN_ES.pdf',  label: 'NEW HIRE FORMS & WAGE NOTICE' },
-      { ackKey: 'ack-pto',    file: (s['lang'] === 'es') ? '10_PTO_Vacation_Policy_ES.pdf' : '06_PTO_Vacation_Policy.pdf', label: 'PTO / VACATION POLICY' },
-      { ackKey: 'ack-wvpp',   file: (s['lang'] === 'es') ? '11_WVPP_ES.pdf' : '07_WVPP_and_Incident_Log.pdf', label: 'WORKPLACE VIOLENCE PREVENTION PLAN (SB 553)' }
-    ];
-    for (const c of companions) {
-      if (!s[c.ackKey]) continue; // only include documents the employee acknowledged
-      const url = storeDocUrl(store, c.file);
-      if (!url) continue;
-      // Divider page so the manager can see where each acknowledged document begins
-      const div = out.addPage([W, H]);
-      div.drawText('ACKNOWLEDGED DOCUMENT', { x: 50, y: H - 70, size: 9, font: fontBold, color: rgb(0.45, 0.45, 0.45) });
-      div.drawText(c.label, { x: 50, y: H - 92, size: 16, font: fontBold });
-      wrapText('Acknowledged by ' + (s['hire-name'] || '-') + (c.esign ? ' — signed on the document\'s own signature line.' : ' — receipt acknowledged on the summary page in this packet.'), l => font.widthOfTextAtSize(l, 10) <= W - 100)
-        .forEach((l, i) => div.drawText(l, { x: 50, y: H - 114 - i * 14, size: 10, font, color: rgb(0.3, 0.3, 0.3) }));
-      try {
-        const res = await fetch(url);
-        if (!res.ok) throw new Error('HTTP ' + res.status);
-        const bytes = await res.arrayBuffer();
-        const doc = await PDFDocument.load(bytes, { ignoreEncryption: true });
-        const pages = await out.copyPages(doc, doc.getPageIndices());
-        pages.forEach(p => out.addPage(p));
-        // Stamp the e-signature on this document's own signature line (last page = esignBlock page).
-        // The offer letter has no blanks: it points to the "Confirmed Terms" on this page, in the letter's own words.
-        if (c.esign && pages.length) {
-          let terms = [];
-          if (c.ackKey === 'ack-offer') {
-            const es = s['lang'] === 'es', role = ROLES[s['mgr_role']], pr = parseFloat(s['mgr_payRate']), usd = n => '$' + n.toFixed(2);
-            const pay = !isFinite(pr) ? (es ? 'sin confirmar, pregúntale a tu gerente' : 'not confirmed, ask your manager')
-              : es ? usd(pr) + ' por hora (hora extra: ' + usd(pr * 1.5) + ' por hora)' : usd(pr) + ' per hour (overtime: ' + usd(pr * 1.5) + ' per hour)';
-            const v = [s['hire-name'] || '-', role ? (es ? role.es : role.en) : (s['mgr_role'] || '-'), pay, s['hire-startdate'] || '-', store.name + ' — ' + store.legalEntity];
-            terms = es ? ['Términos Confirmados (Confirmed Terms)', 'Nombre: ' + v[0], 'Puesto: ' + v[1], 'Pago: ' + v[2], 'Fecha de inicio: ' + v[3], 'Restaurante: ' + v[4]]
-                       : ['Confirmed Terms', 'Name: ' + v[0], 'Position: ' + v[1], 'Pay: ' + v[2], 'Start date: ' + v[3], 'Restaurant: ' + v[4]];
-          }
-          await stampEsignOnPage(out, pages[pages.length - 1], font, s, terms, signAt(store, c.file));
-        }
-      } catch (err) {
-        console.warn('Could not append companion doc ' + c.file + ':', err);
-        div.drawText('(Could not load this document: ' + (err.message || err) + ')', { x: 50, y: H - 150, size: 10, font, color: rgb(0.7, 0, 0) });
-      }
-    }
-  }
-
-  // ============ AUDIT TRAIL ============
-  // Per-item timestamps counter the "one cloned signature / never read it" attack (Ruiz):
-  // shows each acknowledgment was individually checked, when documents were opened,
-  // when the signature was drawn, and whether the pay-rate link was checksum-verified.
-  {
-    const ap = out.addPage([W, H]);
-    let ay = H - 60;
-    ap.drawText('ELECTRONIC SIGNATURE AUDIT TRAIL', { x: 50, y: ay, size: 13, font: fontBold }); ay -= 16;
-    ap.drawText('Recorded automatically by the company\'s new-hire intake app on the employee\'s device.', { x: 50, y: ay, size: 8.5, font, color: rgb(0.4, 0.4, 0.4) }); ay -= 20;
-    const fmt = (iso) => iso ? laTime(iso) : '-';
-    const meta = [
-      ['Employee', s['hire-name'] || '-'],
-      ['Store / Entity', store.name + '  /  ' + store.legalEntity],
-      ['Signature drawn at', fmt(s['signature-at'])],
-      ['Packet assembled at', laTime() + ' (all times: Los Angeles)'],
-      ['Pay rate on manager link', s['mgr_payRate'] ? ('$' + s['mgr_payRate'] + '/hr — as supplied in the manager link (confirm in person)') : (s['mgr_payRate_invalid'] ? 'REJECTED (link checksum mismatch — possible URL edit)' : 'not provided')],
-      ['Device / browser', (navigator.userAgent || '-').slice(0, 95)]
-    ];
-    meta.forEach(([k, v]) => {
-      ap.drawText(k + ':', { x: 50, y: ay, size: 9, font: fontBold });
-      wrapText(String(v), l => font.widthOfTextAtSize(l, 9) <= W - 240).forEach(l => { ap.drawText(l, { x: 190, y: ay, size: 9, font }); ay -= 13; });
-    });
-    ay -= 10;
-    ap.drawText('ITEM-BY-ITEM ACKNOWLEDGMENTS', { x: 50, y: ay, size: 10, font: fontBold }); ay -= 14;
-    for (const item of ACK_ITEMS) {
-      ap.drawText(item.en.title, { x: 50, y: ay, size: 8.5, font: fontBold }); ay -= 11;
-      const opened = s['opened-' + item.key];
-      const line = 'Checked: ' + fmt(s['ackts-' + item.key]) + (item.doc ? ('    |    Document opened: ' + (opened ? fmt(opened) : 'not opened in app')) : '');
-      ap.drawText(line, { x: 62, y: ay, size: 8, font, color: rgb(0.25, 0.25, 0.25) }); ay -= 13;
-      if (ay < 90) break;
-    }
-    ay -= 8;
-    ap.drawText('NOTICES AND PAMPHLETS', { x: 50, y: ay, size: 10, font: fontBold }); ay -= 14;
-    for (const n of noticesFor(store)) {
-      const opened = s['opened-n-' + n.key];
-      ap.drawText(n.en.name + '    |    Read: ' + fmt(s['read-notices']) + (opened ? '    |    Opened: ' + fmt(opened) : ''), { x: 62, y: ay, size: 8, font, color: rgb(0.25, 0.25, 0.25) }); ay -= 12;
-    }
-  }
+  await appendCompanions(out, font, fontBold, s, store);
+  drawAuditTrail(out, font, fontBold, s, store);
 
   // ============ DAY 1 IN-PERSON SIGNATURES (wet ink, both parties) ============
   // The manager PRINTS this page; on Day 1 the employee re-confirms in ink and an
@@ -1842,6 +1797,106 @@ async function generateConsolidatedPdf() {
   return await out.save();
 }
 
+// ============ COMPANION DOCUMENTS (arbitration, offer, forms, PTO, WVPP) ============
+async function appendCompanions(out, font, fontBold, s, store) {
+  const { PDFDocument, rgb } = PDFLib, W = 612, H = 792;
+  // Append the per-entity companion PDFs the employee acknowledged, so the manager gets the
+  // full signed set in one packet. The employee's acknowledgment + signature are recorded on
+  // the signed-handbook signature page above (which lists every acknowledged item).
+  if (store.entityFolder) {
+    // esign: true → this document has an esignBlock signature page (from the generator); after
+    // merging, stamp the employee's e-signature directly on that document's own signature line.
+    const companions = [
+      { ackKey: 'ack-arbitration', file: (s['lang'] === 'es') ? '03_Arbitration_ES.pdf' : '02_Arbitration_EN.pdf', label: 'MUTUAL ARBITRATION AGREEMENT', esign: true },
+      { ackKey: 'ack-offer',  file: (s['lang'] === 'es') ? '09_Offer_Letter_ES.pdf' : '04_Offer_Letter.pdf', label: 'AT-WILL OFFER LETTER', esign: true },
+      { ackKey: 'ack-forms',  file: '05_New_Hire_Forms_EN_ES.pdf',  label: 'NEW HIRE FORMS & WAGE NOTICE' },
+      { ackKey: 'ack-pto',    file: (s['lang'] === 'es') ? '10_PTO_Vacation_Policy_ES.pdf' : '06_PTO_Vacation_Policy.pdf', label: 'PTO / VACATION POLICY' },
+      { ackKey: 'ack-wvpp',   file: (s['lang'] === 'es') ? '11_WVPP_ES.pdf' : '07_WVPP_and_Incident_Log.pdf', label: 'WORKPLACE VIOLENCE PREVENTION PLAN (SB 553)' }
+    ];
+    for (const c of companions) {
+      if (!s[c.ackKey]) continue; // only include documents the employee acknowledged
+      const url = storeDocUrl(store, c.file);
+      if (!url) continue;
+      // Divider page so the manager can see where each acknowledged document begins
+      const div = out.addPage([W, H]);
+      div.drawText('ACKNOWLEDGED DOCUMENT', { x: 50, y: H - 70, size: 9, font: fontBold, color: rgb(0.45, 0.45, 0.45) });
+      div.drawText(c.label, { x: 50, y: H - 92, size: 16, font: fontBold });
+      wrapText('Acknowledged by ' + (s['hire-name'] || '-') + (c.esign ? ' — signed on the document\'s own signature line.' : ' — receipt acknowledged on the summary page in this packet.'), l => font.widthOfTextAtSize(l, 10) <= W - 100)
+        .forEach((l, i) => div.drawText(l, { x: 50, y: H - 114 - i * 14, size: 10, font, color: rgb(0.3, 0.3, 0.3) }));
+      try {
+        const res = await fetch(url);
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const bytes = await res.arrayBuffer();
+        const doc = await PDFDocument.load(bytes, { ignoreEncryption: true });
+        const pages = await out.copyPages(doc, doc.getPageIndices());
+        pages.forEach(p => out.addPage(p));
+        if (LINK && c.ackKey === 'ack-forms') fillWageNotice(pages[0], font, fontBold, s);
+        // Stamp the e-signature on this document's own signature line (last page = esignBlock page).
+        // The offer letter has no blanks: it points to the "Confirmed Terms" on this page, in the letter's own words.
+        if (c.esign && pages.length) {
+          let terms = [];
+          if (c.ackKey === 'ack-offer') {
+            const es = s['lang'] === 'es', role = ROLES[s['mgr_role']], pr = parseFloat(s['mgr_payRate']), usd = n => '$' + n.toFixed(2);
+            const pay = !isFinite(pr) ? (es ? 'sin confirmar, pregúntale a tu gerente' : 'not confirmed, ask your manager')
+              : es ? usd(pr) + ' por hora (hora extra: ' + usd(overtime(pr)) + ' por hora)' : usd(pr) + ' per hour (overtime: ' + usd(overtime(pr)) + ' per hour)';
+            const v = [s['hire-name'] || '-', role ? (es ? role.es : role.en) : (s['mgr_role'] || '-'), pay, s['hire-startdate'] || '-', store.name + ' — ' + store.legalEntity];
+            terms = es ? ['Términos Confirmados (Confirmed Terms)', 'Nombre: ' + v[0], 'Puesto: ' + v[1], 'Pago: ' + v[2], 'Fecha de inicio: ' + v[3], 'Restaurante: ' + v[4]]
+                       : ['Confirmed Terms', 'Name: ' + v[0], 'Position: ' + v[1], 'Pay: ' + v[2], 'Start date: ' + v[3], 'Restaurant: ' + v[4]];
+          }
+          await stampEsignOnPage(out, pages[pages.length - 1], font, s, terms, signAt(store, c.file));
+        }
+      } catch (err) {
+        if (LINK) throw err;   // every paper is in it, or nothing is sent
+        console.warn('Could not append companion doc ' + c.file + ':', err);
+        div.drawText('(Could not load this document: ' + (err.message || err) + ')', { x: 50, y: H - 150, size: 10, font, color: rgb(0.7, 0, 0) });
+      }
+    }
+  }
+
+}
+
+// ============ AUDIT TRAIL ============
+function drawAuditTrail(out, font, fontBold, s, store) {
+  const { rgb } = PDFLib, W = 612, H = 792;
+  // Per-item timestamps counter the "one cloned signature / never read it" attack (Ruiz):
+  // shows each acknowledgment was individually checked, when documents were opened,
+  // when the signature was drawn, and whether the pay-rate link was checksum-verified.
+  {
+    const ap = out.addPage([W, H]);
+    let ay = H - 60;
+    ap.drawText('ELECTRONIC SIGNATURE AUDIT TRAIL', { x: 50, y: ay, size: 13, font: fontBold }); ay -= 16;
+    ap.drawText('Recorded automatically by the company\'s new-hire intake app on the employee\'s device.', { x: 50, y: ay, size: 8.5, font, color: rgb(0.4, 0.4, 0.4) }); ay -= 20;
+    const fmt = (iso) => iso ? laTime(iso) : '-';
+    const meta = [
+      ['Employee', s['hire-name'] || '-'],
+      ['Store / Entity', store.name + '  /  ' + store.legalEntity],
+      ['Signature drawn at', fmt(s['signature-at'])],
+      ['Packet assembled at', laTime() + ' (all times: Los Angeles)'],
+      ['Pay rate on manager link', LINK ? '$' + s['mgr_payRate'] + '/hr, as the manager typed it in the hub' : s['mgr_payRate'] ? ('$' + s['mgr_payRate'] + '/hr — as supplied in the manager link (confirm in person)') : (s['mgr_payRate_invalid'] ? 'REJECTED (link checksum mismatch — possible URL edit)' : 'not provided')],
+      ['Device / browser', (navigator.userAgent || '-').slice(0, 95)]
+    ];
+    meta.forEach(([k, v]) => {
+      ap.drawText(k + ':', { x: 50, y: ay, size: 9, font: fontBold });
+      wrapText(String(v), l => font.widthOfTextAtSize(l, 9) <= W - 240).forEach(l => { ap.drawText(l, { x: 190, y: ay, size: 9, font }); ay -= 13; });
+    });
+    ay -= 10;
+    ap.drawText('ITEM-BY-ITEM ACKNOWLEDGMENTS', { x: 50, y: ay, size: 10, font: fontBold }); ay -= 14;
+    for (const item of ACK_ITEMS) {
+      ap.drawText(item.en.title, { x: 50, y: ay, size: 8.5, font: fontBold }); ay -= 11;
+      const opened = s['opened-' + item.key];
+      const line = 'Checked: ' + fmt(s['ackts-' + item.key]) + (item.doc ? ('    |    Document opened: ' + (opened ? fmt(opened) : 'not opened in app')) : '');
+      ap.drawText(line, { x: 62, y: ay, size: 8, font, color: rgb(0.25, 0.25, 0.25) }); ay -= 13;
+      if (ay < 90) break;
+    }
+    ay -= 8;
+    ap.drawText('NOTICES AND PAMPHLETS', { x: 50, y: ay, size: 10, font: fontBold }); ay -= 14;
+    for (const n of noticesFor(store)) {
+      const opened = s['opened-n-' + n.key];
+      ap.drawText(n.en.name + '    |    Read: ' + fmt(s['read-notices']) + (opened ? '    |    Opened: ' + fmt(opened) : ''), { x: 62, y: ay, size: 8, font, color: rgb(0.25, 0.25, 0.25) }); ay -= 12;
+    }
+  }
+}
+
 async function drawImagePage(pdfDoc, font, fontBold, label, subtitle, dataUrl, W, H) {
   const page = pdfDoc.addPage([W, H]);
   const { rgb } = PDFLib;
@@ -1874,7 +1929,7 @@ async function drawContactPage(pdfDoc, font, fontBold, s, store) {
     y -= 4;
   };
   line('EMERGENCY CONTACT', 'CONTACTO DE EMERGENCIA', 14, fontBold);
-  put("Private. Manager: keep this page in the employee's own file. The employee can change it at any time by telling you.", 8.5, font, rgb(0.35, 0.35, 0.35)); y -= 12;
+  put(LINK ? "Private. It stands on the employee's card in the hub too. The employee can change it at any time by telling the manager." : "Private. Manager: keep this page in the employee's own file. The employee can change it at any time by telling you.", 8.5, font, rgb(0.35, 0.35, 0.35)); y -= 12;
   put((es ? 'Empleado / Employee: ' : 'Employee: ') + (s['hire-name'] || '-'), 11, font, rgb(0, 0, 0));
   put((es ? 'Restaurante / Restaurant: ' : 'Restaurant: ') + store.name + ' — ' + store.legalEntity, 11, font, rgb(0, 0, 0)); y -= 14;
   line('WHO TO CALL', 'A QUIÉN LLAMAR', 11, fontBold);
@@ -1921,6 +1976,7 @@ function missingOn(n) {
     !(s["hire-name"] && winAnsiOk(s["hire-name"])) && ['hire-name', 'Write your full name in English letters, as on your ID.', 'Escribe tu nombre completo con letras en inglés, como en tu ID.'],
     !s["hire-phone"] && ['hire-phone', 'Write your phone number.', 'Escribe tu número de teléfono.'],
     !s["hire-dob"] && ['hire-dob', 'Choose your date of birth.', 'Elige tu fecha de nacimiento.'],
+    LINK && !(ageAtStart(s) >= 14 && ageAtStart(s) <= 90) && ['hire-dob', 'Look at your date of birth again: that day cannot be right.', 'Revisa tu fecha de nacimiento: ese día no puede ser.'],
     !s["hire-startdate"] && ['hire-startdate', 'Choose your first day of work. Not sure? Ask your manager.', 'Elige tu primer día de trabajo. ¿No sabes? Pregúntale a tu gerente.']]);
   if (n === 2 && s['ec-none']) return null;
   if (n === 2) return first([
@@ -1930,7 +1986,7 @@ function missingOn(n) {
   if (n === 4) return s["selfie-data"] ? null : ['selfie-preview-wrap', 'Take a selfie or pick a photo to go on.', 'Toma un selfie o elige una foto para continuar.'];
   if (n === 5) return first([
     !s['read-notices'] && ['notices-tick', 'Read these, then tick this box.', 'Lee esto y luego marca esta casilla.'],
-    ...DOC_SLOTS.map(d => d.required && !s[d.key] && ['card-' + d.key, 'This one is still missing: take a photo or pick a file.', 'Este todavía falta: toma una foto o elige un archivo.'])]);
+    ...(LINK ? [] : DOC_SLOTS).map(d => d.required && !s[d.key] && ['card-' + d.key, 'This one is still missing: take a photo or pick a file.', 'Este todavía falta: toma una foto o elige un archivo.'])]);
   if (n === 6) return first([
     ...ACK_ITEMS.map(a => !s[a.key] && ['card-' + a.key, a.doc && !s['opened-' + a.key] ? 'Open this document, then tick its box.' : 'Tick this box to go on.', a.doc && !s['opened-' + a.key] ? 'Abre este documento y luego marca su casilla.' : 'Marca esta casilla para continuar.']),
     !s["signature-data"] && ['sig-wrap', 'Sign in the box with your finger.', 'Firma en el cuadro con el dedo.']]);
@@ -2015,6 +2071,7 @@ function ageAtStart(s) {
   if (m < 0 || (m === 0 && ref.getDate() < dob.getDate())) age--;
   return (age >= 0 && age < 120) ? age : null;
 }
+function isMinor(s) { const age = ageAtStart(s); return age !== null && age < 18; }
 function updateMinorWarning() {
   const el = document.getElementById('minor-warning');
   if (!el) return;
@@ -2273,7 +2330,7 @@ function getWageInfo() {
   const lang = getLang();
   const role = ROLES[s["mgr_role"]];
   const payRate = parseFloat(s["mgr_payRate"]);
-  const otRate = isFinite(payRate) ? (payRate * 1.5) : null, perHour = lang === 'en' ? ' / hour' : ' / hora';
+  const otRate = isFinite(payRate) ? overtime(payRate) : null, perHour = lang === 'en' ? ' / hour' : ' / hora';
   return {
     rows: [
       { labelEn: "Regular pay rate", labelEs: "Salario regular", value: isFinite(payRate) ? '$' + payRate.toFixed(2) + perHour : null },
@@ -2281,7 +2338,7 @@ function getWageInfo() {
       { labelEn: "Basis of pay", labelEs: "Base del pago", value: lang === 'en' ? "Hourly" : "Por hora" },
       { labelEn: "Allowances (meal/lodging)", labelEs: "Deducciones (comida/alojamiento)", value: lang === 'en' ? "None" : "Ninguna" },
       { labelEn: "Payday", labelEs: "Día de pago", value: store && store.payday ? (lang === 'en' ? store.payday : store.payday.replace('every other Friday (bi-weekly)', 'cada dos semanas, en viernes')) : null },
-      { labelEn: "Role", labelEs: "Rol", value: role ? (lang === 'en' ? role.en : role.es) : null },
+      { labelEn: "Role", labelEs: "Rol", value: role ? (lang === 'en' ? role.en : role.es) : LINK ? s["mgr_role"] : null },
       { labelEn: "Employer (operating LLC)", labelEs: "Empleador (LLC operativo)", value: store ? store.legalEntity : null },
       { labelEn: "Address", labelEs: "Dirección", value: store && store.address ? store.address : null },
       { labelEn: "Phone", labelEs: "Teléfono", value: store && store.phone ? store.phone : null },
@@ -2289,6 +2346,9 @@ function getWageInfo() {
     ]
   };
 }
+
+// With a link in whole cents: 18.65 x 1.5 is 27.975, and toFixed alone can make 27.97 of it (the hub prints 27.98 too)
+function overtime(rate) { return LINK ? Math.round(Math.round(rate * 100) * 1.5) / 100 : rate * 1.5; }
 
 function isPlaceholder(v) {
   return !v || (typeof v === 'string' && v.startsWith('[') && v.endsWith(']'));
@@ -2888,6 +2948,165 @@ function resetAll() {
   location.reload();
 }
 
+// ============ WITH A LINK FROM THE HUB (Staff records, 12-24-2026) ============
+// …/new-hire/#t=<code>: a manager made it for one person, who reads and signs here on their own phone. What they sign goes to the phone's door (hub repo: door/) and stands on their card by itself.
+// The code comes after "#", so no server and no log sees it. The two doors stand here and never in a link: a forged one could send somebody's papers elsewhere.
+// With a link there is no selfie, no ID, no work paper and no tax form on any page, and the birth date never leaves the phone. Without one everything is as it was. Check: node check-send.mjs
+const DOORS = { t: 'https://new-hire-papers.pages.dev', demo: 'https://new-hire-papers-demo.pages.dev' };
+const HASH = /^#(t|demo)=([\w-]*)/.exec(location.hash), LINK = HASH && { door: DOORS[HASH[1]], code: HASH[2] };
+const MARK = LINK ? linkChecksum('link', LINK.code) : '';   // whose data stands on this phone (state.link); the code itself is not kept
+const LINK_PARTS = 'offer,arb,hire,handbook,wvpp,contact,wage,rights,survivors';   // the papers in the file, in the hub's words (paper-rules.js PACKET): the door takes no other
+// The demo's one restaurant, made up; its papers: node sample-papers.mjs
+if (LINK && LINK.door === DOORS.demo) STORES.splice(0, STORES.length, { id: "sk-oakland", entityFolder: "00_Sample", name: "Sample Kitchen Oakland", legalEntity: "SAMPLE KITCHEN, INC. (dba Sample Kitchen Oakland)", web3formsKey: "", handbookUrl: "docs/00_Sample/01_Handbook.pdf",
+  payday: "every other Friday (bi-weekly)", address: "100 Sample Street, Oakland, CA 94600", phone: "(510) 555-0100", workersCompCarrier: "Sample Insurance, 1 Example Road, Oakland, CA 94600, (800) 555-0101 (Policy 0000000)" });
+let PACKET = null, SEND = '';   // the file, for as long as this page is open · how the sending stands: sending, unsent, refused, sent
+
+const say = (tag, en, es) => `<${tag} lang="en">${en}</${tag}><${tag} lang="es">${es}</${tag}>`;
+// The one card that stands there instead of the pages
+const GATE = {
+  opening: say('h2', 'Opening your papers…', 'Abriendo tus papeles…'),
+  offline: say('h2', 'No connection right now', 'Sin conexión en este momento') + say('p', 'Nothing is lost. Check the internet on this phone, then tap the button.', 'No se perdió nada. Revisa el internet de este teléfono y toca el botón.')
+    + '<button class="btn-big" id="gate-again" style="margin:12px 0;">' + say('span', 'Try again', 'Intentar de nuevo') + '</button>' + say('p', 'Does it keep saying this? Tell your manager.', '¿Sigue saliendo esto? Avísale a tu gerente.'),
+  closed: say('h2', 'This link is not open any more', 'Este enlace ya no está abierto') + say('p', '<b>Did you already send your papers?</b> Then we have them, and you are done.', '<b>¿Ya enviaste tus papeles?</b> Entonces ya los tenemos y terminaste.')
+    + say('p', 'If not, ask your manager for a new link.', 'Si no, pídele a tu gerente un enlace nuevo.')
+};
+function gate(which) {
+  const card = document.getElementById('no-link-warn');
+  document.getElementById('wizard').hidden = document.getElementById('start-over').hidden = !!which;
+  card.hidden = !which; card.className = 'card info-card'; card.setAttribute('role', 'status'); if (which) card.innerHTML = GATE[which];
+}
+// Nothing that was typed, signed or told by the manager stays on the phone: only what `more` says
+function forget(more) {
+  localStorage.setItem(STORAGE_KEY, JSON.stringify({ link: MARK, lang: getLang(), ...more }));
+  document.querySelectorAll('#wizard input').forEach(e => { if (e.type === 'checkbox' || e.type === 'radio') e.checked = false; else e.value = ''; });
+  const c = document.getElementById('sig-canvas'); c.width = c.width;
+}
+function linkOver() { PACKET = null; forget({}); gate('closed'); }
+
+const inTime = ms => window.AbortSignal && AbortSignal.timeout ? { signal: AbortSignal.timeout(ms) } : {};   // older phones wait as long as the browser does
+/** What the door says to this link: what the manager typed · { sent: true }: the file with this fingerprint is in already · { gone: true }: not open · null: no answer, or trouble there */
+async function askDoor(file) {
+  try {
+    const r = await fetch(LINK.door + '/api/open', { method: 'POST', headers: { authorization: 'Bearer ' + LINK.code, ...(file ? { 'x-file': file } : {}) }, ...inTime(20000) });
+    return r.status === 410 ? { gone: true } : r.ok ? await r.json() : null;
+  } catch (e) { return null; }
+}
+/** Puts what the manager typed where the pages look for it → true: the pages can show */
+async function openLink() {
+  if (getState()['sent-at']) { gate(null); return true; }
+  gate('opening');
+  if (!getState().lang) { setLang(/^es/i.test(navigator.language) ? 'es' : 'en'); patchState({ lang: undefined }); }   // until the door says which one the manager chose
+  if (LINK.code.length !== 43) { linkOver(); return false; }
+  let o; while (!(o = await askDoor(getState()['packet-sha']))) {
+    gate('offline'); await new Promise(go => { document.getElementById('gate-again').onclick = go; addEventListener('online', go, { once: true }); }); gate('opening');
+  }
+  if (o.gone) { linkOver(); return false; }
+  if (o.sent) papersAreIn();
+  else {
+    const s = getState();
+    patchState({ link: MARK, lang: s.lang || o.lang, mgr_store: o.app, mgr_role: Object.keys(ROLES).find(k => ROLES[k].en === o.position) || o.position, mgr_payRate: o.pay.toFixed(2), 'hire-startdate': o.start, 'hire-name': s['hire-name'] || o.name });
+  }
+  gate(null); return true;
+}
+// The first page that is not finished; undefined = all are. Asked again before sending: ticks of an older visit can stand beside fields that were erased since
+function unfinished() { return [1, 2, 3, 5, 6].find(n => (n !== 3 || contactNamed(getState())) && missingOn(n)); }
+
+const SENDS = {
+  sending: say('h2', 'Sending your papers…', 'Enviando tus papeles…') + say('p', 'Keep this page open. On a slow line it can take a minute.', 'Deja esta página abierta. Si el internet es lento, puede tardar un minuto.'),
+  unsent: say('h2', 'Not sent yet', 'Todavía no se envió') + say('p', 'Nothing is lost: your papers are on this phone. Check the internet, then tap the button.', 'No se perdió nada: tus papeles están en este teléfono. Revisa el internet y toca el botón.'),
+  refused: say('h2', 'We could not take your papers', 'No pudimos recibir tus papeles') + say('p', 'It is not your fault. Try once more. If it does not work, ask your manager for a new link.', 'No es tu culpa. Intenta una vez más. Si no funciona, pídele a tu gerente un enlace nuevo.')
+};
+function showSend(how) {
+  SEND = how; const box = document.getElementById('send-box'), done = how === 'sent', again = how === 'unsent' || how === 'refused'; box.dataset.state = how;
+  box.innerHTML = done ? '<div class="done-hero"><div class="check">✅</div>' + say('h2', 'We have your papers', 'Ya tenemos tus papeles') + say('p', 'Thank you. See you on your first day!', 'Gracias. ¡Nos vemos en tu primer día!') + '</div>'
+    : '<div class="card ' + (again ? 'warn-card' : 'info-card') + '">' + SENDS[how] + (again ? '<button class="btn-big" id="send-again" onclick="sendPapers()" style="margin:12px 0;">' + say('span', 'Send again', 'Enviar de nuevo') + '</button>'
+      + say('p', 'Does it keep saying this? Ask your manager for the papers on paper.', '¿Sigue saliendo esto? Pídele a tu gerente los papeles en papel.') : '') + '</div>';
+  document.getElementById('day1-card').hidden = document.getElementById('training-card').hidden = !done;
+  document.getElementById('day1-permit').hidden = !getState().under18;
+  document.getElementById('own-card').hidden = !(done && PACKET);
+  document.querySelector('.wizard-nav').hidden = document.getElementById('start-over').hidden = !again;
+}
+async function sendPapers() {
+  const s = getState(), n = unfinished();
+  if (n) { showPage(n); showMissing(missingOn(n)); return; }
+  showPage(TOTAL_PAGES); showSend('sending');
+  try {
+    if (s['packet-sha']) {   // an earlier try may have arrived, and only the answer was lost: asked before anything goes again
+      const o = await askDoor(s['packet-sha']); if (!o) throw new Error('no answer');
+      if (o.sent) return papersAreIn(); if (o.gone) return linkOver();
+    }
+    if (!PACKET) { PACKET = await linkPacket(); patchState({ 'packet-sha': PACKET.sha }); }
+    const form = new FormData(); form.append('file', new Blob([PACKET.bytes], { type: 'application/pdf' }), 'papers.pdf'); form.append('contact', PACKET.contact); if (PACKET.permit) form.append('permit', '1');   // under 18: their card asks for the work permit
+    const r = await fetch(LINK.door + '/api/send', { method: 'POST', headers: { authorization: 'Bearer ' + LINK.code, 'x-parts': LINK_PARTS, 'x-file': PACKET.sha }, body: form, ...inTime(180000) });
+    if (r.status === 410) return linkOver();
+    if (r.status === 400) { PACKET = null; patchState({ 'packet-sha': null }); return showSend('refused'); }
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    papersAreIn();
+  } catch (e) { console.warn('not sent:', e && e.message); showSend('unsent'); }
+}
+function papersAreIn() { const s = getState(); forget({ page: TOTAL_PAGES, mgr_store: s['mgr_store'], under18: isMinor(s) || undefined, 'sent-at': new Date().toISOString() }); showPage(TOTAL_PAGES); showSend('sent'); }
+async function saveOwnCopy() {
+  const file = new File([PACKET.bytes], PACKET.name, { type: 'application/pdf' });
+  if (navigator.canShare && navigator.canShare({ files: [file] })) try { return await navigator.share({ files: [file] }); } catch (e) { if (e.name === 'AbortError') return; }
+  const a = document.createElement('a'), u = URL.createObjectURL(file); a.href = u; a.download = PACKET.name; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(u), 60000);
+}
+
+/** The one file that is sent. It is put together here, piece by piece: what is not named in this function cannot be in it. A piece that does not load stops it, and nothing is sent */
+async function linkPacket() {
+  if (typeof PDFLib === 'undefined') await new Promise((ok, no) => { const e = document.createElement('script'), was = document.querySelector('script[src="pdf-lib.min.js"]'); e.src = was.src; e.integrity = was.integrity; e.crossOrigin = 'anonymous'; e.onload = ok; e.onerror = () => no(new Error('pdf-lib')); document.head.append(e); });
+  const { PDFDocument, StandardFonts, rgb } = PDFLib, s = sanitizeStateForPdf(getState()), store = STORES.find(x => x.id === s['mgr_store']), role = ROLES[s['mgr_role']];
+  const out = await PDFDocument.create(), font = await out.embedFont(StandardFonts.Helvetica), bold = await out.embedFont(StandardFonts.HelveticaBold), gray = rgb(0.4, 0.4, 0.4);
+
+  // whose papers these are
+  const page = out.addPage([612, 792]); let y = 732;
+  const put = (text, size, f = font, x = 50, color) => { wrapText(text, l => f.widthOfTextAtSize(l, size) <= 562 - x).forEach(l => { page.drawText(l, { x, y, size, font: f, color }); y -= size + 5; }); };
+  put('NEW HIRE PAPERS, SIGNED ON THE PHONE', 9, bold, 50, gray); y -= 14;
+  put(s['hire-name'], Math.min(24, 512 / bold.widthOfTextAtSize(s['hire-name'], 1)), bold); y -= 14;
+  [['Position', role ? role.en : s['mgr_role']], ['Pay', '$' + s['mgr_payRate'] + ' per hour, overtime $' + overtime(parseFloat(s['mgr_payRate'])).toFixed(2)], ['First day', s['hire-startdate']], ['Restaurant', store.name], ['Employer', store.legalEntity], ['Phone', s['hire-phone']],
+    ['Age on first day', isMinor(s) ? 'Under 18: a valid work permit is needed before the first shift' : '18 or over'], ['Signed', laTime(s['signature-at']) + ' (Los Angeles time), on their own phone']].forEach(([k, v]) => { page.drawText(k + ':', { x: 50, y, size: 10, font: bold }); put(v, 10, font, 145); });
+  y -= 14; put('IN THIS FILE', 9, bold, 50, gray);
+  ['Employee handbook, signed', 'Acknowledgments and signature, with the notices and pamphlets that were read', 'Emergency contact', 'Mutual arbitration agreement, signed', 'Offer letter, signed', 'Wage notice and new hire forms', 'Time off policy', 'Workplace violence prevention plan', 'Audit trail of the signature'].forEach(x => put('- ' + x, 10));
+  y -= 14; put('Tax forms, ID and work papers are never in this file: they stay on paper at the restaurant. The page that is signed with a pen on the first day comes from the hub.', 8.5, font, 50, gray);
+
+  const handbook = await generateSignedHandbook(); if (!handbook) throw new Error('handbook');
+  const signed = await PDFDocument.load(dataUrlToUint8Array(handbook)); (await out.copyPages(signed, signed.getPageIndices())).forEach(p => out.addPage(p));
+  await drawContactPage(out, font, bold, s, store);
+  await appendCompanions(out, font, bold, s, store);
+  drawAuditTrail(out, font, bold, s, store);
+
+  const bytes = await out.save(), sha = [...new Uint8Array(await crypto.subtle.digest('SHA-256', bytes))].map(x => x.toString(16).padStart(2, '0')).join('');
+  const c = getState(), text = k => (c[k] || '').trim(), contact = JSON.stringify(c['ec-none'] ? { none: true } : { name: text('ec-name'), relation: text('ec-relation'), phone: text('ec-phone'), tell: c['ec-tell'] });
+  return { bytes, sha, contact, permit: isMinor(s), name: packetFilename(s) };
+}
+// The wage notice (paper 05, page 1) has two lines for a pen, "On paper: $____ per hour, overtime $____", in English and Spanish. → [{ pay: [x, y], over: [x, y] }, …], read off the page itself (as the
+// hub's paper-print.js does), so that papers made again need no new numbers here; null = the page looks different
+function wageLines(page, font) {
+  const c = page.node.Contents(), lines = {}, text = (c.asArray ? c.asArray().map(r => page.doc.context.lookup(r)) : [c]).map(x => new TextDecoder('latin1').decode(PDFLib.decodePDFRawStream(x).decode())).join('\n');
+  for (const [, x, y, piece] of text.matchAll(/1 0 0 1 (\S+) (\S+)\s+cm\s+BT(.*?)\bET\b/gs)) {
+    const m = /(\S+) 0 0 \S+ (\S+) (\S+)\s+Tm/.exec(piece), words = [...piece.matchAll(/\(((?:\\.|[^\\)])*)\)/gs)].map(t => t[1].replace(/\\(.)/g, '$1')).join('').replace(/[^ -~]/g, 'x');
+    if (m) for (const u of words.matchAll(/_{6,}/g)) { const at = [+x + +m[2] + font.widthOfTextAtSize(words.slice(0, u.index), +m[1]), +y + +m[3]], k = Math.round(at[1]); (lines[k] = lines[k] || []).push(at); }
+  }
+  const l = Object.values(lines); return l.length === 2 && l.every(x => x.length === 2) ? l.map(x => { const [pay, over] = x.sort((a, b) => a[0] - b[0]); return { pay, over }; }) : null;
+}
+// Whose notice it is, on top, and the pay on its lines. A page that looks different keeps its lines empty: it says itself that the pay then stands on the signed page (check-send.mjs looks at every company's)
+function fillWageNotice(page, font, bold, s) {
+  const role = ROLES[s['mgr_role']], es = s['lang'] === 'es', pay = parseFloat(s['mgr_payRate']), [y, m, d] = s['hire-startdate'].split('-'); let lines = null; try { lines = wageLines(page, font); } catch (e) { console.warn('wage lines', e); }
+  [[['Employee / Empleado: ', s['hire-name']]], [['Position / Puesto: ', role ? (es ? role.es : role.en) : s['mgr_role']], ['      First day / Primer día: ', +m + '/' + +d + '/' + y]]].forEach((row, i) => {
+    const bits = row.flatMap(([a, b]) => [[a, font], [b, bold]]), size = Math.min(10, 468 / bits.reduce((w, [t, f]) => w + f.widthOfTextAtSize(t, 1), 0)); let x = 72;
+    bits.forEach(([t, f]) => { page.drawText(t, { x, y: 752 - i * 13, size, font: f }); x += f.widthOfTextAtSize(t, size); });
+  });
+  (lines || []).forEach(l => [[l.pay, pay], [l.over, overtime(pay)]].forEach(([[x, y], v]) => page.drawText(v.toFixed(2), { x: x + 2, y: y + 0.5, size: 9.5, font: bold })));
+}
+
+addEventListener('hashchange', () => location.reload());   // another link tapped while this page is open
+if (LINK) {
+  ['online', 'visibilitychange'].forEach(e => addEventListener(e, () => { if (SEND === 'unsent' && document.visibilityState === 'visible') sendPapers(); }));   // the internet, or the person, is back
+  document.querySelectorAll('[data-nolink]').forEach(e => e.remove());
+  document.querySelectorAll('[data-link]').forEach(e => { e.hidden = false; });
+  document.querySelectorAll('.step-num').forEach((e, i) => { e.textContent = i + 1; });
+  gate('opening');   // before the PDF library is there
+}
+
 // ============ INIT ============
 // ============ MANAGER LINK GENERATOR (open the app with ?manager-tools) ============
 // Builds the personalized employee link WITH the pay-rate checksum, so managers never
@@ -2978,9 +3197,12 @@ function renderManagerTools() {
   };
 }
 
-function init() {
+async function init() {
   // Migrate old keys
   ['omc_intake_v1', 'omc_intake_v2'].forEach(k => localStorage.removeItem(k));
+
+  // What stands on this phone belongs to one link, or to the page without one: another visit's data goes before anything else.
+  if ((getState().link || '') !== MARK) localStorage.removeItem(STORAGE_KEY);
 
   // Wipe any stale, never-submitted PII left on this device before doing anything else.
   purgeAbandonedSession();
@@ -2988,7 +3210,8 @@ function init() {
   // Manager mode: ?manager-tools renders the link generator instead of the wizard.
   if (new URLSearchParams(location.search).has('manager-tools')) { renderManagerTools(); return; }
 
-  const hasManagerLink = ingestUrlParams();
+  if (LINK && !await openLink()) return;
+  const hasManagerLink = !!LINK || ingestUrlParams();
   document.getElementById('no-link-warn').hidden = hasManagerLink;
 
   const s = getState();
@@ -3037,6 +3260,8 @@ function init() {
 
   // A phone that began with the older page (it had no contact step) goes there first; nothing it has is lost.
   const at = getCurrentPage();
+  if (LINK && s['sent-at']) { showPage(TOTAL_PAGES); return showSend('sent'); }
+  if (LINK) return showPage(Math.min(at, unfinished() || TOTAL_PAGES - 1));
   showPage(s['purged-at'] ? TOTAL_PAGES : at > 2 && !contactDone(s) ? (contactNamed(s) ? 3 : 2) : at);
 }
 
