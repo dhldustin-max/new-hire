@@ -23,7 +23,7 @@
   .lang-toggle { display: flex; gap: 0; background: #fff; border: 1px solid #e5e7eb; border-radius: 999px; padding: 3px; box-shadow: 0 1px 2px rgba(0,0,0,0.04); }
   .lang-toggle button {
     border: 0; background: transparent; padding: 5px 12px; font-size: 12px; font-weight: 600;
-    color: #6b7280; cursor: pointer; border-radius: 999px; font-family: inherit;
+    color: #6b7280; cursor: pointer; border-radius: 999px; font-family: inherit; min-width: 44px; min-height: 44px;
   }
   .lang-toggle button.active { background: #111827; color: #fff; }
 
@@ -36,18 +36,18 @@
   .step {
     flex: 1; display: flex; flex-direction: column; align-items: center; gap: 3px;
     padding: 5px 2px; border-radius: 8px;
-    font-size: 10px; color: #9ca3af; font-weight: 600;
+    font-size: 10px; color: #4b5563; font-weight: 600;
   }
   .step-num {
     width: 24px; height: 24px; border-radius: 50%;
     display: inline-flex; align-items: center; justify-content: center;
-    background: #f3f4f6; color: #9ca3af; font-weight: 700; font-size: 11px;
+    background: #f3f4f6; color: #4b5563; font-weight: 700; font-size: 11px;
     border: 2px solid #f3f4f6;
   }
   .step.active { color: #111827; }
   .step.active .step-num { background: #111827; color: #fff; border-color: #111827; }
-  .step.done { color: #16a34a; }
-  .step.done .step-num { background: #16a34a; color: #fff; border-color: #16a34a; }
+  .step.done { color: #15803d; }
+  .step.done .step-num { background: #15803d; color: #fff; border-color: #15803d; }
   .step-label { text-transform: uppercase; letter-spacing: 0.4px; font-size: 9px; }
 
   /* Hero */
@@ -78,10 +78,10 @@
   /* Form fields */
   .field { margin-bottom: 12px; }
   .field label { display: block; font-size: 11px; color: #6b7280; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 600; margin-bottom: 6px; }
-  .field input { width: 100%; padding: 11px 13px; font-size: 15px; border: 1px solid #d1d5db; border-radius: 8px; font-family: inherit; background: #fff; }
+  .field input { width: 100%; padding: 11px 13px; font-size: 16px; min-height: 46px; border: 1px solid #d1d5db; border-radius: 8px; font-family: inherit; background: #fff; }
   .field input:focus { outline: none; border-color: #111827; box-shadow: 0 0 0 3px rgba(17,24,39,0.08); }
   .field-readonly { background: #f9fafb; padding: 10px 12px; border-radius: 8px; border: 1px dashed #d1d5db; margin-bottom: 8px; }
-  .field-readonly .ro-label { font-size: 10px; color: #9ca3af; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 600; }
+  .field-readonly .ro-label { font-size: 10px; color: #4b5563; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 600; }
   .field-readonly .ro-value { font-size: 14px; color: #111827; font-weight: 600; margin-top: 2px; }
 
   /* Selfie page */
@@ -94,7 +94,7 @@
   }
   .selfie-preview-wrap img { width: 100%; height: 100%; object-fit: cover; }
   .selfie-empty {
-    text-align: center; color: #9ca3af; font-size: 14px; padding: 20px;
+    text-align: center; color: #4b5563; font-size: 14px; padding: 20px;
   }
   .selfie-empty .icon { font-size: 56px; margin-bottom: 10px; }
 
@@ -156,15 +156,15 @@
   .form-row .desc { font-size: 11.5px; color: #6b7280; margin-top: 2px; }
   .form-row .actions { display: flex; gap: 6px; }
   .form-row a {
-    font-size: 11.5px; padding: 5px 10px; border-radius: 6px;
-    background: #111827; color: #fff; text-decoration: none; font-weight: 600;
+    font-size: 13px; padding: 5px 10px; border-radius: 6px; min-width: 44px; min-height: 44px;
+    display: inline-flex; align-items: center; justify-content: center; background: #111827; color: #fff; text-decoration: none; font-weight: 600;
     white-space: nowrap;
   }
   .form-row a.secondary { background: #fff; color: #111827; border: 1px solid #d1d5db; }
 
   /* Buttons */
   .btn {
-    display: inline-block; padding: 12px 18px; border-radius: 10px;
+    display: inline-block; padding: 12px 18px; border-radius: 10px; min-height: 46px;
     background: #111827; color: #fff; font-size: 14px; font-weight: 700;
     border: 0; cursor: pointer; text-decoration: none; font-family: inherit;
   }
@@ -280,11 +280,11 @@
   }
   .sig-placeholder {
     position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
-    color: #9ca3af; font-size: 13px; pointer-events: none;
+    color: #6b7280; font-size: 13px; pointer-events: none;
   }
   .sig-actions { display: flex; gap: 8px; margin-top: 8px; }
   .sig-actions button {
-    padding: 8px 14px; font-size: 13px; font-weight: 600;
+    padding: 8px 14px; font-size: 13px; font-weight: 600; min-height: 44px;
     background: #fff; color: #111827; border: 1px solid #d1d5db;
     border-radius: 8px; cursor: pointer; font-family: inherit;
   }
@@ -315,14 +315,14 @@
   .ack-card-subtitle { font-size: 11px; color: #6b7280; margin-top: 2px; text-transform: uppercase; letter-spacing: 0.4px; }
   .ack-card-body { font-size: 12.5px; color: #374151; line-height: 1.55; margin-top: 8px; }
   .ack-card-pdf {
-    display: inline-block; margin-top: 8px;
-    font-size: 12px; padding: 6px 10px; border-radius: 6px;
+    display: inline-flex; align-items: center; min-height: 44px; margin-top: 8px;
+    font-size: 13px; padding: 6px 12px; border-radius: 6px;
     background: #111827; color: #fff; text-decoration: none; font-weight: 600;
   }
   .ack-card-pdf.disabled { background: #d1d5db; color: #6b7280; pointer-events: none; }
   .ack-card-checkbox {
     display: flex; gap: 10px; align-items: flex-start;
-    margin-top: 10px; padding: 10px;
+    margin-top: 10px; padding: 12px; min-height: 44px;
     background: #fffbeb; border: 1px solid #fde68a; border-radius: 8px;
     cursor: pointer;
   }
@@ -330,10 +330,10 @@
   .ack-card-checkbox input { width: 18px; height: 18px; flex-shrink: 0; accent-color: #16a34a; margin-top: 1px; }
   .ack-card-checkbox label { font-size: 12.5px; line-height: 1.5; cursor: pointer; color: #78350f; font-weight: 600; }
   .ack-card.checked .ack-card-checkbox label { color: #14532d; }
-  .ack-section-header { font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.6px; color: #6b7280; margin: 18px 2px 8px; }
+  .ack-section-header { font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.6px; color: #4b5563; margin: 18px 2px 8px; }
   .ack-section-header:first-child { margin-top: 2px; }
   .ack-card-separate { border-color: #c7d2fe; background: #f5f3ff; }
-  .ack-card-separate .ack-card-subtitle { color: #6366f1; font-weight: 700; }
+  .ack-card-separate .ack-card-subtitle { color: #4338ca; font-weight: 700; }
 
   /* Wage Theft Prevention Notice — wage info table */
   .wage-table {
@@ -376,8 +376,21 @@
   .submit-status.loading { background: #dbeafe; color: #1e3a8a; border: 1px solid #93c5fd; }
 
   /* Footer */
-  .footer { text-align: center; font-size: 11px; color: #9ca3af; margin-top: 30px; }
-  .footer a { color: #9ca3af; text-decoration: underline; }
+  .footer { text-align: center; font-size: 11px; color: #4b5563; margin-top: 30px; }
+  .footer a { color: #4b5563; text-decoration: underline; display: inline-block; padding: 14px 16px; }
+
+  /* What is still missing: right under the field or card it is about */
+  p.err { color: #991b1b; font-size: 14px; font-weight: 600; line-height: 1.4; margin: 8px 0 4px; }
+  .field input[aria-invalid] { border-color: #dc2626; box-shadow: 0 0 0 3px rgba(220,38,38,0.15); }
+  :focus-visible { outline: 3px solid #2563eb; outline-offset: 2px; }
+
+  /* Emergency contact: the no-one tick and the three answers */
+  fieldset { border: 0; min-width: 0; }
+  fieldset:disabled { opacity: 0.45; }
+  .choice { font-size: 15px; line-height: 1.4; padding: 14px 12px; color: #111827; background: #fff; border-color: #d1d5db; }
+  .ack-card-checkbox:has(input:checked) { background: #ecfdf5; border-color: #15803d; }
+  .choice input { width: 22px; height: 22px; accent-color: #15803d; margin-top: 0; }
+  @media (max-width: 360px) { .form-row { grid-template-columns: 28px 1fr; } .form-row .actions { grid-column: 2; } }
 
   /* Language visibility */
   body[data-lang="en"] [lang="es"] { display: none; }
@@ -439,10 +452,11 @@
 
     <div class="wizard-progress">
       <div class="step active" data-step="1"><span class="step-num">1</span><span class="step-label" lang="en">Info</span><span class="step-label" lang="es">Info</span></div>
-      <div class="step" data-step="2"><span class="step-num">2</span><span class="step-label" lang="en">Selfie</span><span class="step-label" lang="es">Selfie</span></div>
-      <div class="step" data-step="3"><span class="step-num">3</span><span class="step-label" lang="en">Docs</span><span class="step-label" lang="es">Docs</span></div>
-      <div class="step" data-step="4"><span class="step-num">4</span><span class="step-label" lang="en">Sign</span><span class="step-label" lang="es">Firma</span></div>
-      <div class="step" data-step="5"><span class="step-num">5</span><span class="step-label" lang="en">Done</span><span class="step-label" lang="es">Listo</span></div>
+      <div class="step" data-step="2"><span class="step-num">2</span><span class="step-label" lang="en">Contact</span><span class="step-label" lang="es">Contacto</span></div>
+      <div class="step" data-step="4"><span class="step-num">3</span><span class="step-label" lang="en">Selfie</span><span class="step-label" lang="es">Selfie</span></div>
+      <div class="step" data-step="5"><span class="step-num">4</span><span class="step-label" lang="en">Docs</span><span class="step-label" lang="es">Docs</span></div>
+      <div class="step" data-step="6"><span class="step-num">5</span><span class="step-label" lang="en">Sign</span><span class="step-label" lang="es">Firma</span></div>
+      <div class="step" data-step="7"><span class="step-num">6</span><span class="step-label" lang="en">Done</span><span class="step-label" lang="es">Listo</span></div>
     </div>
 
     <!-- ============ PAGE 1: INFO ============ -->
@@ -461,10 +475,10 @@
         <h4 lang="en" style="color:#3730a3;">🔒 Your privacy</h4>
         <h4 lang="es" style="color:#3730a3;">🔒 Tu privacidad</h4>
         <p lang="en" style="font-size:12.5px;color:#1f2937;line-height:1.55;">
-          What we collect (your name, date of birth, phone, photos of your ID and work-authorization documents, selfie, signature, and signed tax forms) is used only to hire you — for I-9 verification, payroll setup, and identity confirmation — by <b>your store's operating company</b>. Everything stays <b>on this device</b>; at the last step you save the finished PDF packet to your phone and <b>hand it to your manager</b> (nothing is uploaded to any server or file-sharing site). After you confirm you saved it, <b>the photos and signature are erased from this device.</b> Your store keeps its copy only as long as needed for hiring and legal record-keeping. You can request access to or deletion of your data at any time via your manager (CCPA/CPRA rights). By continuing, you confirm you've read this.
+          What we collect (your name, date of birth, phone, photos of your ID and work-authorization documents, selfie, signature, signed tax forms, and an emergency contact if you name one) is used only to hire you — for I-9 verification, payroll setup, and identity confirmation — by <b>your store's operating company</b>. Everything stays <b>on this device</b>; at the last step you save the finished PDF packet to your phone and <b>hand it to your manager</b> (nothing is uploaded to any server or file-sharing site). After you confirm you saved it, <b>the photos, signature and emergency contact are erased from this device.</b> Your store keeps its copy only as long as needed for hiring and legal record-keeping. You can request access to or deletion of your data at any time via your manager (CCPA/CPRA rights). By continuing, you confirm you've read this.
         </p>
         <p lang="es" style="font-size:12.5px;color:#1f2937;line-height:1.55;">
-          Lo que recopilamos (tu nombre, fecha de nacimiento, teléfono, fotos de tu identificación y documentos de autorización de trabajo, selfie, firma y formularios fiscales firmados) se usa solo para contratarte — verificación I-9, nómina y confirmación de identidad — por <b>la compañía operadora de tu tienda</b>. Todo permanece <b>en este dispositivo</b>; en el último paso guardas el PDF terminado en tu teléfono y <b>se lo entregas a tu gerente</b> (nada se sube a ningún servidor ni sitio de archivos). Tras confirmar que lo guardaste, <b>las fotos y la firma se borran de este dispositivo.</b> Tu tienda conserva su copia solo el tiempo necesario para la contratación y los registros legales. Puedes pedir acceso o eliminación de tus datos en cualquier momento a través de tu gerente (derechos CCPA/CPRA). Al continuar, confirmas que has leído esto.
+          Lo que recopilamos (tu nombre, fecha de nacimiento, teléfono, fotos de tu identificación y documentos de autorización de trabajo, selfie, firma, formularios fiscales firmados y un contacto de emergencia si das uno) se usa solo para contratarte — verificación I-9, nómina y confirmación de identidad — por <b>la compañía operadora de tu tienda</b>. Todo permanece <b>en este dispositivo</b>; en el último paso guardas el PDF terminado en tu teléfono y <b>se lo entregas a tu gerente</b> (nada se sube a ningún servidor ni sitio de archivos). Tras confirmar que lo guardaste, <b>las fotos, la firma y el contacto de emergencia se borran de este dispositivo.</b> Tu tienda conserva su copia solo el tiempo necesario para la contratación y los registros legales. Puedes pedir acceso o eliminación de tus datos en cualquier momento a través de tu gerente (derechos CCPA/CPRA). Al continuar, confirmas que has leído esto.
         </p>
       </div>
 
@@ -472,27 +486,27 @@
         <h3 lang="en">Your information</h3>
         <h3 lang="es">Tu información</h3>
         <div class="field">
-          <label lang="en">Full legal name</label>
-          <label lang="es">Nombre legal completo</label>
-          <input id="hire-name" type="text" autocomplete="name" placeholder="First + Last / Nombre + Apellido" />
+          <label for="hire-name" lang="en">Full legal name</label>
+          <label for="hire-name" lang="es">Nombre legal completo</label>
+          <input id="hire-name" type="text" autocomplete="name" enterkeyhint="next" placeholder="First + Last / Nombre + Apellido" />
           <div id="name-latin-warning" style="display:none; margin-top:8px; padding:10px; border-radius:8px; background:#fef2f2; border:1px solid #ef4444;">
             <p lang="en" style="margin:0; font-size:12.5px; color:#991b1b;">Please use <b>English letters only</b> — type your name exactly as it appears on your ID / work documents (I-9, W-4).</p>
             <p lang="es" style="margin:0; font-size:12.5px; color:#991b1b;">Usa <b>solo letras en inglés</b> — escribe tu nombre exactamente como aparece en tu ID / documentos de trabajo (I-9, W-4).</p>
           </div>
         </div>
         <div class="field">
-          <label lang="en">Mobile phone</label>
-          <label lang="es">Teléfono móvil</label>
-          <input id="hire-phone" type="tel" autocomplete="tel" placeholder="(555) 123-4567" />
+          <label for="hire-phone" lang="en">Mobile phone</label>
+          <label for="hire-phone" lang="es">Teléfono móvil</label>
+          <input id="hire-phone" type="tel" autocomplete="tel" enterkeyhint="done" placeholder="(555) 123-4567" />
         </div>
         <div class="field">
-          <label lang="en">Date of birth</label>
-          <label lang="es">Fecha de nacimiento</label>
+          <label for="hire-dob" lang="en">Date of birth</label>
+          <label for="hire-dob" lang="es">Fecha de nacimiento</label>
           <input id="hire-dob" type="date" max="2020-01-01" />
         </div>
         <div class="field">
-          <label lang="en">Start date</label>
-          <label lang="es">Fecha de inicio</label>
+          <label for="hire-startdate" lang="en">Start date</label>
+          <label for="hire-startdate" lang="es">Fecha de inicio</label>
           <input id="hire-startdate" type="date" />
         </div>
         <div id="minor-warning" style="display:none; margin-top:10px; padding:12px; border-radius:10px; background:#fef3c7; border:1px solid #f59e0b;">
@@ -521,15 +535,54 @@
           <div class="ro-value" id="ro-buddy">—</div>
         </div>
       </div>
+    </section>
 
-      <div id="page1-hint" class="card info-card" hidden>
-        <p lang="en" style="font-size:12.5px;color:#1e40af;">Fill in your name, phone, and start date to continue.</p>
-        <p lang="es" style="font-size:12.5px;color:#1e40af;">Completa tu nombre, teléfono y fecha de inicio para continuar.</p>
+    <!-- ============ PAGE 2: EMERGENCY CONTACT (Labor Code 1555) ============ -->
+    <section class="wizard-page" data-page="2" hidden>
+      <div class="card">
+        <h2 lang="en">📞 Who should we call in an emergency?</h2>
+        <h2 lang="es">📞 ¿A quién llamamos en una emergencia?</h2>
+        <p lang="en">If something happens to you at work, we call this person. You do not have to name anyone, and you can leave any box empty.</p>
+        <p lang="es">Si te pasa algo en el trabajo, llamamos a esta persona. No tienes que dar el nombre de nadie y puedes dejar vacía cualquier casilla.</p>
+        <fieldset id="ec-fields" style="margin-top:14px;">
+          <div class="field">
+            <label for="ec-name" lang="en">This person's name</label>
+            <label for="ec-name" lang="es">Nombre de esta persona</label>
+            <input id="ec-name" type="text" autocomplete="off" autocapitalize="words" enterkeyhint="next" maxlength="60" />
+          </div>
+          <div class="field">
+            <label for="ec-relation" lang="en">Who is this person to you?</label>
+            <label for="ec-relation" lang="es">¿Quién es para ti?</label>
+            <input id="ec-relation" type="text" autocomplete="off" enterkeyhint="next" maxlength="60" placeholder="Mother, friend… / Mamá, amigo…" />
+          </div>
+          <div class="field">
+            <label for="ec-phone" lang="en">This person's phone</label>
+            <label for="ec-phone" lang="es">Teléfono de esta persona</label>
+            <input id="ec-phone" type="tel" autocomplete="off" enterkeyhint="done" maxlength="30" placeholder="(555) 123-4567" />
+          </div>
+        </fieldset>
+        <label class="ack-card-checkbox choice"><input type="checkbox" id="ec-none" onchange="onContactNone(this.checked)" />
+          <span lang="en">I do not want to name anyone</span><span lang="es">No quiero dar el nombre de nadie</span></label>
+        <p class="meta" lang="en">You can change this at any time: just tell your manager.</p>
+        <p class="meta" lang="es">Puedes cambiarlo cuando quieras: solo díselo a tu gerente.</p>
       </div>
     </section>
 
-    <!-- ============ PAGE 2: SELFIE ============ -->
-    <section class="wizard-page" data-page="2" hidden>
+    <!-- ============ PAGE 3: TELL THIS PERSON? (only when someone is named) ============ -->
+    <section class="wizard-page" data-page="3" hidden>
+      <div class="card" role="radiogroup" aria-labelledby="ec-question">
+        <h2 id="ec-question"><span lang="en">If you are arrested or detained, should we tell this person?</span><span lang="es">Si te arrestan o te detienen, ¿le avisamos a esta persona?</span></h2>
+        <p id="ec-person" style="font-weight:600;white-space:pre-line;"></p>
+        <p lang="en">California law lets you choose. Any answer is fine.</p>
+        <p lang="es">La ley de California te deja elegir. Cualquier respuesta está bien.</p>
+        <div id="ec-answers"></div>
+        <p class="meta" lang="en">You can change this answer at any time: just tell your manager.</p>
+        <p class="meta" lang="es">Puedes cambiar esta respuesta cuando quieras: solo díselo a tu gerente.</p>
+      </div>
+    </section>
+
+    <!-- ============ PAGE 4: SELFIE ============ -->
+    <section class="wizard-page" data-page="4" hidden>
       <div class="card">
         <h3 lang="en">📷 Take a selfie</h3>
         <h3 lang="es">📷 Toma un selfie</h3>
@@ -566,8 +619,8 @@
       </div>
     </section>
 
-    <!-- ============ PAGE 3: DOCUMENTS ============ -->
-    <section class="wizard-page" data-page="3" hidden>
+    <!-- ============ PAGE 5: DOCUMENTS ============ -->
+    <section class="wizard-page" data-page="5" hidden>
       <div class="card">
         <h3 lang="en">📋 Step 1 — Download tax forms, fill them out</h3>
         <h3 lang="es">📋 Paso 1 — Descarga formularios fiscales, llénalos</h3>
@@ -608,73 +661,14 @@
         </div>
       </div>
 
-      <div class="card">
-        <h3 lang="en">📖 California pamphlets — required reading</h3>
-        <h3 lang="es">📖 Folletos de California — lectura obligatoria</h3>
-        <p lang="en">California requires your employer to give you these at hire. Open each one (they're yours to keep — no signature needed here; you'll confirm receipt in the Sign step).</p>
-        <p lang="es">California exige que tu empleador te entregue estos folletos al contratarte. Abre cada uno (son tuyos — no necesitas firmar aquí; confirmarás que los recibiste en el paso de Firma).</p>
-
-        <div class="form-row">
-          <div class="icon">🩹</div>
-          <div>
-            <div class="name">Workers' Comp — Time of Hire</div>
-            <div class="desc" lang="en">What to do if you're hurt at work (DWC).</div>
-            <div class="desc" lang="es">Qué hacer si te lastimas en el trabajo (DWC).</div>
-          </div>
-          <div class="actions">
-            <a href="https://www.dir.ca.gov/dwc/DWCPamphlets/TimeOfHirePamphlet.pdf" target="_blank" rel="noopener" onclick="recordPamphletOpen()">EN</a>
-            <a href="https://www.dir.ca.gov/dwc/DWCPamphlets/TimeOfHirePamphlet_spanish.pdf" target="_blank" rel="noopener" class="secondary" onclick="recordPamphletOpen()">ES</a>
-          </div>
-        </div>
-
-        <div class="form-row">
-          <div class="icon">🏥</div>
-          <div>
-            <div class="name">SDI — DE 2515</div>
-            <div class="desc" lang="en">State Disability Insurance benefits.</div>
-            <div class="desc" lang="es">Seguro Estatal de Incapacidad.</div>
-          </div>
-          <div class="actions">
-            <a href="https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de2515.pdf" target="_blank" rel="noopener" onclick="recordPamphletOpen()">EN</a>
-            <a href="https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de2515s.pdf" target="_blank" rel="noopener" class="secondary" onclick="recordPamphletOpen()">ES</a>
-          </div>
-        </div>
-
-        <div class="form-row">
-          <div class="icon">👶</div>
-          <div>
-            <div class="name">Paid Family Leave — DE 2511</div>
-            <div class="desc" lang="en">Paid leave to care for family / new child.</div>
-            <div class="desc" lang="es">Licencia pagada para cuidar familia / bebé.</div>
-          </div>
-          <div class="actions">
-            <a href="https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de2511.pdf" target="_blank" rel="noopener" onclick="recordPamphletOpen()">EN</a>
-            <a href="https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de2511s.pdf" target="_blank" rel="noopener" class="secondary" onclick="recordPamphletOpen()">ES</a>
-          </div>
-        </div>
-
-        <div class="form-row">
-          <div class="icon">🛡️</div>
-          <div>
-            <div class="name">Sexual Harassment (CRD)</div>
-            <div class="desc" lang="en">Your rights + how to report (CA Civil Rights Dept).</div>
-            <div class="desc" lang="es">Tus derechos y cómo reportar (Depto. de Derechos Civiles de CA).</div>
-          </div>
-          <div class="actions"><a href="https://calcivilrights.ca.gov/posters/sexual-harassment/" target="_blank" rel="noopener" onclick="recordPamphletOpen()">Link</a></div>
-        </div>
-
-        <div class="form-row">
-          <div class="icon">🤝</div>
-          <div>
-            <div class="name">Survivors' Right to Time Off (CRD)</div>
-            <div class="desc" lang="en">Time off & protections if you or your family is a victim of violence (AB 2499).</div>
-            <div class="desc" lang="es">Tiempo libre y protecciones si tú o tu familia son víctimas de violencia (AB 2499).</div>
-          </div>
-          <div class="actions">
-            <a href="https://calcivilrights.ca.gov/wp-content/uploads/sites/32/2025/07/Survivors-Right-to-Time-Off_English-B.pdf" target="_blank" rel="noopener" onclick="recordPamphletOpen()">EN</a>
-            <a href="https://calcivilrights.ca.gov/wp-content/uploads/sites/32/2025/07/Survivors-Right-to-Time-Off_Spanish-B.pdf" target="_blank" rel="noopener" class="secondary" onclick="recordPamphletOpen()">ES</a>
-          </div>
-        </div>
+      <div class="card" id="notices-card">
+        <h3 lang="en">📖 Notices and pamphlets — required reading</h3>
+        <h3 lang="es">📖 Avisos y folletos — lectura obligatoria</h3>
+        <p lang="en">The law says your employer must give you these when you are hired. Open and read them. They are yours to keep. Then tick the box below.</p>
+        <p lang="es">La ley exige que tu empleador te entregue esto al contratarte. Ábrelos y léelos. Son tuyos. Luego marca la casilla de abajo.</p>
+        <div id="notice-rows"></div>
+        <label class="ack-card-checkbox" id="notices-tick"><input type="checkbox" id="cb-notices" onchange="onNoticesRead(this.checked)" />
+          <span><b lang="en">I have read all of these</b><b lang="es">He leído todos estos</b></span></label>
       </div>
 
       <div class="card" style="border-left:4px solid #d97706;background:#fffbeb;">
@@ -698,8 +692,8 @@
       </div>
     </section>
 
-    <!-- ============ PAGE 4: ACKNOWLEDGMENTS + SIGNATURE ============ -->
-    <section class="wizard-page" data-page="4" hidden>
+    <!-- ============ PAGE 6: ACKNOWLEDGMENTS + SIGNATURE ============ -->
+    <section class="wizard-page" data-page="6" hidden>
       <div class="ack-progress" id="ack-progress">
         <div class="ack-progress-bar"><div class="ack-progress-fill" id="ack-progress-fill" style="width:0%"></div></div>
         <span class="ack-progress-text" id="ack-progress-text">0 / 7</span>
@@ -716,9 +710,11 @@
       <div class="card">
         <h3 lang="en">✍️ Sign here</h3>
         <h3 lang="es">✍️ Firma aquí</h3>
-        <p lang="en" style="font-size:12.5px;color:#6b7280;">Your signature below confirms <b>all</b> the items above. Use your finger on phone, mouse on computer.</p>
-        <p lang="es" style="font-size:12.5px;color:#6b7280;">Tu firma confirma <b>todos</b> los puntos de arriba. Usa el dedo en el teléfono, ratón en la computadora.</p>
-        <div class="sig-wrap">
+        <p lang="en"><b>Signing here is signing all of these papers, on this phone.</b> Do you prefer paper? Do not sign here: ask your manager for the papers.</p>
+        <p lang="es"><b>Firmar aquí es firmar todos estos papeles, en este teléfono.</b> ¿Prefieres papel? No firmes aquí: pídele los papeles a tu gerente.</p>
+        <p lang="en" style="font-size:12.5px;color:#6b7280;">Use your finger on phone, mouse on computer.</p>
+        <p lang="es" style="font-size:12.5px;color:#6b7280;">Usa el dedo en el teléfono, ratón en la computadora.</p>
+        <div class="sig-wrap" id="sig-wrap">
           <canvas id="sig-canvas" width="900" height="300"></canvas>
           <div id="sig-placeholder" class="sig-placeholder">
             <span lang="en">✏️ Sign here</span>
@@ -735,8 +731,8 @@
       </div>
     </section>
 
-    <!-- ============ PAGE 5: DONE + SUBMIT ============ -->
-    <section class="wizard-page" data-page="5" hidden>
+    <!-- ============ PAGE 7: DONE + SUBMIT ============ -->
+    <section class="wizard-page" data-page="7" hidden>
       <div class="done-hero">
         <div class="check">✅</div>
         <h2 lang="en">Almost done!</h2>
@@ -776,14 +772,21 @@
               <b lang="en">I saved my packet and will give it to my manager.</b>
               <b lang="es">Guardé mi paquete y se lo daré a mi gerente.</b>
               <br>
-              <span style="font-size:11.5px;color:#92400e;" lang="en">Checking this erases your photos, ID, and signature from this device for your privacy. Make sure you saved the PDF first.</span>
-              <span style="font-size:11.5px;color:#92400e;" lang="es">Al marcar, tus fotos, ID y firma se borran de este dispositivo por tu privacidad. Asegúrate de haber guardado el PDF primero.</span>
+              <span style="font-size:11.5px;color:#92400e;" lang="en">Checking this erases your photos, ID, signature and emergency contact from this device for your privacy. Make sure you saved the PDF first.</span>
+              <span style="font-size:11.5px;color:#92400e;" lang="es">Al marcar, tus fotos, ID, firma y contacto de emergencia se borran de este dispositivo por tu privacidad. Asegúrate de haber guardado el PDF primero.</span>
             </span>
           </label>
         </div>
 
-        <p class="meta" lang="en" id="submit-help-en">🔒 Your packet stays on your phone — it is not uploaded anywhere. You hand it to your manager directly. After you confirm you saved it, all photos and your signature are erased from this device.</p>
-        <p class="meta" lang="es" id="submit-help-es">🔒 Tu paquete permanece en tu teléfono — no se sube a ningún lado. Se lo entregas a tu gerente directamente. Tras confirmar que lo guardaste, todas las fotos y tu firma se borran de este dispositivo.</p>
+        <p class="meta" lang="en" id="submit-help-en">🔒 Your packet stays on your phone — it is not uploaded anywhere. You hand it to your manager directly. After you confirm you saved it, all photos, your signature and the emergency contact are erased from this device.</p>
+        <p class="meta" lang="es" id="submit-help-es">🔒 Tu paquete permanece en tu teléfono — no se sube a ningún lado. Se lo entregas a tu gerente directamente. Tras confirmar que lo guardaste, todas las fotos, tu firma y el contacto de emergencia se borran de este dispositivo.</p>
+      </div>
+
+      <div class="card" id="training-card">
+        <h4 lang="en">Customer service training</h4>
+        <h4 lang="es">Capacitación de servicio al cliente</h4>
+        <p lang="en">One more thing when you start: a short training, <b>about 30 minutes, paid</b>, from the QR code at your restaurant. Ask your manager.</p>
+        <p lang="es">Una cosa más cuando empieces: una capacitación corta, <b>unos 30 minutos, pagados</b>, con el código QR de tu restaurante. Pregúntale a tu gerente.</p>
       </div>
 
       <div class="card">
@@ -814,7 +817,7 @@
       <a href="#" onclick="resetAll(); return false;" lang="en">Start over</a>
       <a href="#" onclick="resetAll(); return false;" lang="es">Empezar de nuevo</a>
     </div>
-    <div style="margin-top:8px;color:#c7c7cc;font-size:10px;">v2026-12-23b</div>
+    <div style="margin-top:8px;font-size:10px;">v2026-12-24a</div>
   </div>
 
 </div>
@@ -854,31 +857,37 @@ if (self !== top && !(new URLSearchParams(location.search).has('manager-tools') 
   try { top.location = self.location; } catch (e) { document.documentElement.innerHTML = ''; }
 }
 
+// ============ DATES ============
+// Every date the page prints is the day in Los Angeles, whatever the phone is set to (UTC showed tomorrow in the evening).
+// en-US on purpose: other languages bring signs the PDF font does not have. t = a saved time; without it, now.
+function laDate(t) { return new Date(t || Date.now()).toLocaleDateString('en-US', { timeZone: 'America/Los_Angeles' }); }   // 12/24/2026
+function laTime(t) { return new Date(t || Date.now()).toLocaleString('en-US', { timeZone: 'America/Los_Angeles' }).replace(/\u202f/g, ' '); }   // 12/24/2026, 7:05:00 PM
+function laDay(t) { const [m, d, y] = laDate(t).split('/'); return y + '-' + m.padStart(2, '0') + '-' + d.padStart(2, '0'); }   // 2026-12-24
+
 // ============ DATA ============
 const STORES = [
   // Per-store wage info for Wage Theft Prevention Notice (CA Labor Code §2810.5).
   // legalEntity = real employer of record (Secretary of State name) from the document generator.
   // handbookUrl = that entity's own generated CA handbook (converted to PDF). payday is the
   // entity's default; payRate is per-hire (URL param ?payRate=18, overtime auto 1.5x).
-  // address/phone/workersCompCarrier still need filling per LLC.
   { id: "ohgane-oakland", entityFolder: "02_KhoCorporation_Ohgane_Oakland",       name: "Ohgane Oakland",       legalEntity: "KHO CORPORATION (dba Ohgane Korean BBQ)",        web3formsKey: "f6d6a95b-2ee5-4e3d-a054-b5a1eec203f9", handbookUrl: "docs/02_KhoCorporation_Ohgane_Oakland/01_Handbook.pdf", payday: "every other Friday (bi-weekly)", address: "3915 Broadway, Oakland, CA 94611", phone: "(510) 594-8300", workersCompCarrier: "Amtrust, 800 Superior Ave E 21st Fl, Cleveland OH 44114, 877-528-7878 (Policy SWC1624156)" },
   { id: "ohgane-concord", entityFolder: "03_OhDakInc_Ohgane_Concord",       name: "Ohgane Concord",       legalEntity: "OH! DAK, INC. (dba Ohgane Korean BBQ)",            web3formsKey: "", handbookUrl: "docs/03_OhDakInc_Ohgane_Concord/01_Handbook.pdf", payday: "every other Friday (bi-weekly)", address: "1671 Willow Pass Rd, Concord, CA 94520", phone: "(925) 798-9292", workersCompCarrier: "Markel, 10275 West Higgins Rd Ste 750, Rosemont IL 60018, (888) 500-3344 (Policy MWC0129864-09)" },
-  { id: "ohgane-alameda", entityFolder: "01_OhAlameda_Ohgane_Alameda",       name: "Ohgane Alameda",       legalEntity: "OH ALAMEDA, INC. (dba Ohgane Korean BBQ)",            web3formsKey: "", handbookUrl: "docs/01_OhAlameda_Ohgane_Alameda/01_Handbook.pdf", payday: "every other Friday (bi-weekly)", address: "2211 S Shore Center #160, Alameda, CA 94501", phone: "(510) 594-8300", workersCompCarrier: "Markel, 10275 West Higgins Rd Ste 750, Rosemont IL 60018, (888) 500-3344 (Policy MWC0187130-06)" },
-  { id: "tangjip-hayward", entityFolder: "05_OhMainInc_Tangjip_Hayward",      name: "Tangjip Hayward",      legalEntity: "OH MAIN INC (dba Tangjip)",                     web3formsKey: "", handbookUrl: "docs/05_OhMainInc_Tangjip_Hayward/01_Handbook.pdf", payday: "every other Friday (bi-weekly)", address: "22507 Main St, Hayward, CA 94541", phone: "(510) 727-1568", workersCompCarrier: "", notReady: "workers' comp carrier missing" },
-  { id: "tangjip-concord", entityFolder: "07_OhPakInc_Tangjip_Concord",      name: "Tangjip Concord",      legalEntity: "OH PAK, INC. (dba Tangjip)",                      web3formsKey: "", handbookUrl: "docs/07_OhPakInc_Tangjip_Concord/01_Handbook.pdf", payday: "every other Friday (bi-weekly)", address: "1679 Willow Pass Rd, Concord, CA 94520", phone: "(925) 265-8333", workersCompCarrier: "Markel, 10275 West Higgins Rd Ste 750, Rosemont IL 60018, (888) 500-3344 (Policy MWC0231894-02)" },
-  { id: "tangjip-alameda", entityFolder: "06_EatBopCorp_Tangjip_Alameda",      name: "Tangjip Alameda",      legalEntity: "EAT BOP CORPORATION (dba Tangjip)",                    web3formsKey: "", handbookUrl: "docs/06_EatBopCorp_Tangjip_Alameda/01_Handbook.pdf", payday: "every other Friday (bi-weekly)", address: "2201 #D, S Shore Center, Alameda, CA 94501", phone: "(510) 263-8717", workersCompCarrier: "Markel, 10275 West Higgins Rd Ste 750, Rosemont IL 60018, (888) 500-3344 (Policy MWC0139958-08)" },
-  { id: "oh-g-burger-berkeley", entityFolder: "10_ChiyangInc_OhGBurger_Berkeley", name: "Oh G Burger Berkeley", legalEntity: "CHIYANG, INC. (dba Oh G Burger)",                 web3formsKey: "", handbookUrl: "docs/10_ChiyangInc_OhGBurger_Berkeley/01_Handbook.pdf", payday: "every other Friday (bi-weekly)", address: "1823 Solano Ave, Berkeley, CA 94707", phone: "(510) 559-9313", workersCompCarrier: "Farmers, 6301 Owensmouth Ave, Woodland Hills CA 91367, (888) 711-4249 (Policy A09523223)" },
-  { id: "obento-hayward", entityFolder: "08_OhBentoInc_Obento_Hayward",       name: "Obento Hayward",       legalEntity: "OH BENTO INC (dba Obento)",                     web3formsKey: "", handbookUrl: "docs/08_OhBentoInc_Obento_Hayward/01_Handbook.pdf", payday: "every other Friday (bi-weekly)", address: "22501 Main St, Hayward, CA 94541", phone: "(951) 961-9924", workersCompCarrier: "Farmers, 6301 Owensmouth Ave, Woodland Hills CA 91367, (888) 711-4249 (Policy A09525826)" },
-  { id: "hanshin-pocha-oakland", entityFolder: "11_MandSLlc_HanshinPocha_Oakland",name: "Hanshin Pocha Oakland",legalEntity: "M&S LLC (dba Hanshin Pocha)",                   web3formsKey: "", handbookUrl: "docs/11_MandSLlc_HanshinPocha_Oakland/01_Handbook.pdf", payday: "every other Friday (bi-weekly)", address: "4869 Telegraph Ave, Oakland, CA 94609", phone: "(510) 654-2000", workersCompCarrier: "Amtrust, 800 Superior Ave E 21st Fl, Cleveland OH 44114, 877-528-7878 (Policy SNP1586005)" },
+  { id: "ohgane-alameda", entityFolder: "01_OhAlameda_Ohgane_Alameda",       name: "Ohgane Alameda",       legalEntity: "OH ALAMEDA, INC. (dba Ohgane Korean BBQ)",            web3formsKey: "", handbookUrl: "docs/01_OhAlameda_Ohgane_Alameda/01_Handbook.pdf", payday: "every other Friday (bi-weekly)", address: "2211 S Shore Center #160, Alameda, CA 94501", phone: "(510) 775-7538", workersCompCarrier: "Markel, 10275 West Higgins Rd Ste 750, Rosemont IL 60018, (888) 500-3344 (Policy MWC0187130-06)" },
+  { id: "tangjip-hayward", entityFolder: "05_OhMainInc_Tangjip_Hayward",      name: "Tangjip Hayward",      legalEntity: "OH MAIN INC (dba Tangjip)",                     web3formsKey: "", handbookUrl: "docs/05_OhMainInc_Tangjip_Hayward/01_Handbook.pdf", payday: "every other Friday (bi-weekly)", address: "22507 Main St, Hayward, CA 94541", phone: "(510) 727-1568", workersCompCarrier: "Farmers, 6301 Owensmouth Ave, Woodland Hills CA 91367, (888) 711-4249 (Policy A09525679)" },
+  { id: "tangjip-concord", entityFolder: "07_OhPakInc_Tangjip_Concord",      name: "Tangjip Concord",      legalEntity: "OH PAK, INC. (dba Tangjip)",                      web3formsKey: "", handbookUrl: "docs/07_OhPakInc_Tangjip_Concord/01_Handbook.pdf", payday: "every other Friday (bi-weekly)", address: "1679 Willow Pass Rd, Concord, CA 94520", phone: "(925) 265-8333", workersCompCarrier: "Markel, 10275 West Higgins Rd Ste 750, Rosemont IL 60018, (888) 500-3344 (Policy MWC0231894-03)" },
+  { id: "tangjip-alameda", entityFolder: "06_EatBopCorp_Tangjip_Alameda",      name: "Tangjip Alameda",      legalEntity: "EAT BOP CORPORATION (dba Tangjip)",                    web3formsKey: "", handbookUrl: "docs/06_EatBopCorp_Tangjip_Alameda/01_Handbook.pdf", payday: "every other Friday (bi-weekly)", address: "2201 #D, S Shore Center, Alameda, CA 94501", phone: "(510) 263-8717", 
+    // renews on 01-09-2027: the line of the day of signing
+    get workersCompCarrier() { return laDay(getState()['signature-at']) < '2027-01-09' ? "Markel, 10275 West Higgins Rd Ste 750, Rosemont IL 60018, (888) 500-3344 (Policy MWC0139958-08)" : "Markel, 10275 West Higgins Rd Ste 750, Rosemont IL 60018, (888) 500-3344 (Policy MWC0139958-09)"; } },
+  { id: "obento-hayward", entityFolder: "08_OhBentoInc_Obento_Hayward",       name: "Obento Hayward",       legalEntity: "OH BENTO INC (dba Obento)",                     web3formsKey: "", handbookUrl: "docs/08_OhBentoInc_Obento_Hayward/01_Handbook.pdf", payday: "every other Friday (bi-weekly)", address: "22521 Main St, Hayward, CA 94541", phone: "(510) 274-5358", workersCompCarrier: "Farmers, 6301 Owensmouth Ave, Woodland Hills CA 91367, (888) 711-4249 (Policy A09525826)" },
+  { id: "hanshin-pocha-oakland", entityFolder: "11_MandSLlc_HanshinPocha_Oakland",name: "oh crab! Seafood Boil", legalEntity: "M&S LLC (dba oh crab! Seafood Boil)",                   web3formsKey: "", handbookUrl: "docs/11_MandSLlc_HanshinPocha_Oakland/01_Handbook.pdf", payday: "every other Friday (bi-weekly)", address: "4869 Telegraph Ave, Oakland, CA 94609", phone: "(510) 654-2000", workersCompCarrier: "Amtrust, 800 Superior Ave E 21st Fl, Cleveland OH 44114, 877-528-7878 (Policy SWC1674598)" },
   // Spoon (Berkeley) + Bowl'd (Albany) are the SAME entity JECHI INC — one handbook with both city addenda.
   { id: "spoon-berkeley", entityFolder: "04_JechiInc_Bowld_Albany_Spoon",       name: "Spoon Korean Bistro",  legalEntity: "JECHI, INC. (dba Spoon Korean Bistro)",          web3formsKey: "", handbookUrl: "docs/04_JechiInc_Bowld_Albany_Spoon/01_Handbook.pdf", payday: "every other Friday (bi-weekly)", address: "933 Ashby Ave, Berkeley, CA 94710", phone: "(510) 704-9555", workersCompCarrier: "Markel, 10275 West Higgins Rd Ste 750, Rosemont IL 60018, (888) 500-3344 (Policy MWC0197330-05)" },
   { id: "bowld-albany", entityFolder: "04_JechiInc_Bowld_Albany_Spoon",         name: "Bowl'd Albany",        legalEntity: "JECHI, INC. (dba Bowl’d Korean Rice Bar)",        web3formsKey: "", handbookUrl: "docs/04_JechiInc_Bowld_Albany_Spoon/01_Handbook.pdf", payday: "every other Friday (bi-weekly)", address: "1479 Solano Ave, Albany, CA 94706", phone: "(510) 526-6223", workersCompCarrier: "Markel, 10275 West Higgins Rd Ste 750, Rosemont IL 60018, (888) 500-3344 (Policy MWC0197330-05)" },
-  { id: "mad-for-sushi-dublin", entityFolder: "09_OhDublin_MadForSushi_Dublin", name: "Mad For Sushi Dublin", legalEntity: "OH DUBLIN INC (dba Mad for Sushi)",                 web3formsKey: "", handbookUrl: "docs/09_OhDublin_MadForSushi_Dublin/01_Handbook.pdf", payday: "every other Friday (bi-weekly)", address: "7222 Regional St, Dublin, CA 94568", phone: "(925) 248-8915", workersCompCarrier: "", notReady: "workers' comp carrier missing" },
   { id: "jjamppong-zizon-oakland", entityFolder: "12_OhBroadwayInc_JjamppongZizon_Oakland", name: "Jjamppong Zizon Oakland", legalEntity: "OH BROADWAY INC (dba Jjamppong Zizon)", web3formsKey: "", handbookUrl: "docs/12_OhBroadwayInc_JjamppongZizon_Oakland/01_Handbook.pdf", payday: "every other Friday (bi-weekly)", address: "3905 Broadway, Oakland, CA 94611", phone: "(510) 907-3174", workersCompCarrier: "Farmers, 6301 Owensmouth Ave, Woodland Hills CA 91367, (888) 711-4249 (Policy A09527476)" },
-  { id: "jjamppong-zizon-hayward", entityFolder: "13_OhHaywardInc_JjamppongZizon_Hayward", name: "Jjamppong Zizon Hayward", legalEntity: "OH HAYWARD INC (dba Jjamppong Zizon)", web3formsKey: "", handbookUrl: "docs/13_OhHaywardInc_JjamppongZizon_Hayward/01_Handbook.pdf", payday: "every other Friday (bi-weekly)", address: "", phone: "", workersCompCarrier: "Farmers, 6301 Owensmouth Ave, Woodland Hills CA 91367, (888) 711-4249 (Policy A09528625)", notReady: "address/phone missing — store opening soon" },
+  { id: "jjamppong-zizon-hayward", entityFolder: "13_OhHaywardInc_JjamppongZizon_Hayward", name: "Jjamppong Zizon Hayward", legalEntity: "OH HAYWARD INC (dba Jjamppong Zizon)", web3formsKey: "", handbookUrl: "docs/13_OhHaywardInc_JjamppongZizon_Hayward/01_Handbook.pdf", payday: "every other Friday (bi-weekly)", address: "702 A St, Hayward, CA 94541", phone: "(510) 274-5311", workersCompCarrier: "Farmers, 6301 Owensmouth Ave, Woodland Hills CA 91367, (888) 711-4249 (Policy A09528625)" },
 ];
 
-// Acknowledgments shown on Page 4. ONE signature covers all of them.
+// Acknowledgments shown on the Sign page. ONE signature covers all of them.
 // group "documents" = real per-entity PDFs (from the document generator) with an Open button;
 //   `doc` (and optional `docES`) is the filename inside docs/<store.entityFolder>/.
 // group "policies" = statement-only acknowledgments. "ack-wtpn" also renders the live wage table.
@@ -900,7 +909,7 @@ const ACK_ITEMS = [
     es: { title: "Carta de Oferta (Empleo de Voluntad)", body: "Acepto la oferta de empleo de voluntad. Entiendo que cualquiera de las partes (yo o el LLC operativo del restaurante) puede terminar la relación laboral en cualquier momento, con o sin causa o aviso." }
   },
   {
-    key: "ack-forms", icon: "📝", group: "documents", doc: "05_New_Hire_Forms_EN_ES.pdf",
+    key: "ack-forms", icon: "📝", group: "documents", doc: "05_New_Hire_Forms_EN_ES.pdf", docKO: "15_Wage_Notice_KO.pdf",
     en: { title: "New Hire Forms & Wage Notice", subtitle: "incl. CA Labor Code §2810.5", body: "I have received and reviewed the new hire forms, including the §2810.5 wage notice and the meal-period record/waiver pages." },
     es: { title: "Formularios de Nuevo Empleado y Aviso Salarial", subtitle: "incl. CA Labor Code §2810.5", body: "He recibido y revisado los formularios de nuevo empleado, incluido el aviso salarial §2810.5 y las páginas de registro/renuncia del período de comida." }
   },
@@ -926,11 +935,6 @@ const ACK_ITEMS = [
     es: { title: "Política de Prevención de Acoso Sexual", body: "He recibido la política de prevención de acoso sexual de la compañía. Entiendo que el acoso, las represalias y la discriminación están prohibidos y puedo reportar al gerente, al Gerente General, o al CA Civil Rights Department." }
   },
   {
-    key: "ack-comp", icon: "🏥", group: "policies",
-    en: { title: "Workers' Compensation Pamphlet", subtitle: "CA Labor Code §3551", body: "I have received the workers' compensation pamphlet describing my rights if I am injured on the job." },
-    es: { title: "Folleto de Compensación de Trabajadores", subtitle: "CA Labor Code §3551", body: "He recibido el folleto de compensación de trabajadores que describe mis derechos si me lesiono en el trabajo." }
-  },
-  {
     key: "ack-sick", icon: "🤒", group: "policies",
     en: { title: "Paid Sick Leave Notice", subtitle: "Healthy Workplaces, Healthy Families Act", body: "I have been notified of my paid sick leave rights under the Healthy Workplaces, Healthy Families Act." },
     es: { title: "Aviso de Licencia por Enfermedad Pagada", subtitle: "Healthy Workplaces, Healthy Families Act", body: "He sido notificado de mis derechos de licencia por enfermedad pagada bajo HWHFA." }
@@ -939,20 +943,45 @@ const ACK_ITEMS = [
     key: "ack-breaks", icon: "☕", group: "policies",
     en: { title: "Meal & Rest Break Policy", body: "I understand California law gives me a 30-minute uninterrupted, duty-free meal break for shifts over 5 hours, and a paid 10-minute rest break for every 4 hours worked. If I am not given a break, I will tell my manager or the General Manager immediately." },
     es: { title: "Política de Descansos para Comer y Descansar", body: "Entiendo que la ley de CA me da un descanso de 30 minutos sin interrupciones para comer en turnos de más de 5 horas, y un descanso pagado de 10 minutos por cada 4 horas trabajadas. Si no recibo un descanso, le diré al gerente o al Gerente General inmediatamente." }
-  },
-  {
-    key: "ack-pamphlets", icon: "📖", group: "policies",
-    en: { title: "California Pamphlets", subtitle: "SDI, PFL, Sexual Harassment", body: "I received links to the required California pamphlets on the Documents step and can open them any time: State Disability Insurance (DE 2515), Paid Family Leave (DE 2511), and the Civil Rights Department's sexual harassment information." },
-    es: { title: "Folletos de California", subtitle: "SDI, PFL, Acoso Sexual", body: "Recibí los enlaces a los folletos obligatorios de California en el paso de Documentos y puedo abrirlos cuando quiera: Seguro Estatal de Incapacidad (DE 2515), Licencia Familiar Pagada (DE 2511) y la información sobre acoso sexual del Departamento de Derechos Civiles." }
   }
 ];
 
-// Timestamp when the employee opens any required CA pamphlet link (audit trail support
-// for the ack-pamphlets acknowledgment; pamphlets are external state PDFs, not per-store docs).
-function recordPamphletOpen() {
-  const s = getState();
-  if (!s['opened-ack-pamphlets']) patchState({ 'opened-ack-pamphlets': new Date().toISOString() });
-}
+// Notices and pamphlets to give at hire (Docs step). One tick covers them all; the packet lists each by name with the day.
+// Official links only: open every one again each January. `oakland` = only for restaurants in Oakland.
+const NOTICES = [
+  { key: "kyr", icon: "📣", EN: "https://www.dir.ca.gov/dlse/Know-Your-Rights-Notice/Know-Your-Rights-Notice-English.pdf", ES: "https://www.dir.ca.gov/dlse/Know-Your-Rights-Notice/Know-Your-Rights-Notice-Spanish.pdf",
+    en: { name: "Know Your Rights notice 2027", desc: "Your rights at work, also when police or immigration agents come (Labor Code 1553)." },
+    es: { name: "Aviso Conozca sus derechos 2027", desc: "Tus derechos en el trabajo, también cuando llegan la policía o agentes de inmigración (Código Laboral 1553)." } },
+  { key: "oakland", oakland: true, icon: "🌳", EN: "https://www.oaklandca.gov/files/assets/city/v/1/workplace-employment-standards/documents/download-posters/minwage_measureff_english_posterset_2027.pdf", ES: "https://www.oaklandca.gov/files/assets/city/v/1/workplace-employment-standards/documents/download-posters/city-of-oakland-minimum-wage-ordinance_es.pdf",
+    en: { name: "Oakland minimum wage and sick leave notice 2027", desc: "From the City of Oakland." },
+    es: { name: "Aviso de Oakland: salario mínimo y licencia por enfermedad 2027", desc: "De la Ciudad de Oakland." } },
+  { key: "health", icon: "🩺", EN: "https://www.dol.gov/sites/dolgov/files/ebsa/laws-and-regulations/laws/affordable-care-act/for-employers-and-advisers/model-notice-for-employers-who-do-not-offer-a-health-plan.pdf", ES: "https://www.dol.gov/sites/dolgov/files/EBSA/laws-and-regulations/laws/affordable-care-act/for-employers-and-advisers/model-notice-for-employers-who-do-not-offer-a-health-plan-es.pdf",
+    en: { name: "Health Insurance Marketplace notice", desc: "Where to look for health insurance (U.S. Department of Labor)." },
+    es: { name: "Aviso del Mercado de Seguros Médicos", desc: "Dónde buscar seguro médico (Departamento de Trabajo de EE. UU.)." } },
+  { key: "comp", icon: "🩹", EN: "https://www.dir.ca.gov/dwc/DWCPamphlets/TimeOfHirePamphlet.pdf", ES: "https://www.dir.ca.gov/dwc/DWCPamphlets/TimeOfHirePamphlet_spanish.pdf",
+    en: { name: "Workers' Comp — Time of Hire", desc: "What to do if you're hurt at work (DWC)." },
+    es: { name: "Compensación de trabajadores — al contratar", desc: "Qué hacer si te lastimas en el trabajo (DWC)." } },
+  { key: "sdi", icon: "🏥", EN: "https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de2515.pdf", ES: "https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de2515s.pdf",
+    en: { name: "State Disability Insurance — DE\u00a02515", desc: "Money if you cannot work because you are sick or hurt." },
+    es: { name: "Seguro Estatal de Incapacidad — DE\u00a02515", desc: "Dinero si no puedes trabajar por enfermedad o lesión." } },
+  { key: "pfl", icon: "👶", EN: "https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de2511.pdf", ES: "https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de2511s.pdf",
+    en: { name: "Paid Family Leave — DE\u00a02511", desc: "Paid leave to care for family / new child." },
+    es: { name: "Licencia Familiar Pagada — DE\u00a02511", desc: "Licencia pagada para cuidar familia / bebé." } },
+  { key: "harass", icon: "🛡️", EN: "https://calcivilrights.ca.gov/wp-content/uploads/sites/32/2020/03/Sexual-Harassment-Fact-Sheet_ENG.pdf", ES: "https://calcivilrights.ca.gov/wp-content/uploads/sites/32/2020/04/Sexual-Harassment-Fact-Sheet_SP.pdf",
+    en: { name: "Sexual Harassment (CRD)", desc: "Your rights + how to report (CA Civil Rights Dept)." },
+    es: { name: "Acoso sexual (CRD)", desc: "Tus derechos y cómo reportar (Depto. de Derechos Civiles de CA)." } },
+  { key: "survivors", icon: "🤝", EN: "https://calcivilrights.ca.gov/wp-content/uploads/sites/32/2025/07/Survivors-Right-to-Time-Off_English-B.pdf", ES: "https://calcivilrights.ca.gov/wp-content/uploads/sites/32/2025/07/Survivors-Right-to-Time-Off_Spanish-B.pdf",
+    en: { name: "Survivors' Right to Time Off (CRD)", desc: "Time off & protections if you or your family is a victim of violence (AB 2499)." },
+    es: { name: "Sobrevivientes: derecho a ausentarse (CRD)", desc: "Tiempo libre y protecciones si tú o tu familia son víctimas de violencia (AB 2499)." } }
+];
+function noticesFor(store) { return NOTICES.filter(n => !n.oakland || (store && /, Oakland, CA/.test(store.address))); }
+
+// The three answers about arrest or detention (Labor Code 1555): the same words on the screen and in the packet.
+const EC_TELL = {
+  work:  { en: "Yes, if it happens at work.", es: "Sí, si pasa en el trabajo." },
+  hours: { en: "Yes, if it happens at work, and also during my work hours somewhere else when the company knows about it.", es: "Sí, si pasa en el trabajo, y también en otro lugar durante mis horas de trabajo cuando la compañía lo sepa." },
+  no:    { en: "No. Do not tell anyone.", es: "No. No le avisen a nadie." }
+};
 
 // Build the URL to a per-store generated document (handbook, arbitration, offer, etc.)
 function storeDocUrl(store, filename) {
@@ -964,20 +993,17 @@ function storeDocUrl(store, filename) {
 // Used by ?manager-tools to stop a link being generated below the store city's minimum and
 // memorialized in a signed §2810.5 wage notice. THESE EXPIRE — when rates change, update the
 // table AND push WAGE_TABLE_VALID_THROUGH forward, or the check silently goes stale.
-//   CA state:  $16.90 → $17.40 on 2027-01-01 (announced 2026-07-31)
-//   Oakland / Hayward: adjust every Jan 1 (city publishes by ~Oct 1)
-//   Alameda / Berkeley: adjust every Jul 1 (current rates hold through 2027-06-30)
-const WAGE_TABLE_VALID_THROUGH = '2026-12-31';
+//   CA state, Oakland, Hayward: every Jan 1 (published in the summer / by ~Oct 1)
+//   Alameda / Berkeley: every Jul 1 (current rates hold through 2027-06-30)
+const WAGE_TABLE_VALID_THROUGH = '2027-06-30';
 const STORE_MIN_WAGE = {
-  'ohgane-oakland': 17.34, 'hanshin-pocha-oakland': 17.34, 'jjamppong-zizon-oakland': 17.34,  // Oakland
+  'ohgane-oakland': 17.85, 'hanshin-pocha-oakland': 17.85, 'jjamppong-zizon-oakland': 17.85,  // Oakland
   'ohgane-alameda': 17.76, 'tangjip-alameda': 17.76,                                          // Alameda
-  'oh-g-burger-berkeley': 19.61, 'spoon-berkeley': 19.61,                                     // Berkeley
-  'obento-hayward': 17.79,                                                                    // Hayward (26+)
-  'ohgane-concord': 16.90, 'tangjip-concord': 16.90, 'bowld-albany': 16.90                     // CA state rate
+  'spoon-berkeley': 19.61                                                                     // Berkeley
 };
-const CA_STATE_MIN = 16.90;
+const CA_STATE_MIN = 17.40;   // also Concord, Albany, and Hayward for 25 or fewer employees (each of our companies there)
 function wageTableStale() {
-  return new Date().toISOString().slice(0, 10) > WAGE_TABLE_VALID_THROUGH;
+  return laDay() > WAGE_TABLE_VALID_THROUGH;
 }
 
 const ROLES = {
@@ -1003,7 +1029,8 @@ const DOC_SLOTS = [
 ];
 
 const STORAGE_KEY = "omc_intake_v3";
-const TOTAL_PAGES = 5;
+const TOTAL_PAGES = 7;
+const CONTACT_KEYS = ["ec-name", "ec-relation", "ec-phone", "ec-none", "ec-tell"];   // the emergency contact: one page of the packet, wiped from the phone with the photos
 
 // ============ STATE ============
 function getState() {
@@ -1060,8 +1087,7 @@ function purgeAbandonedSession() {
   if (!touched || (Date.now() - touched) < ABANDON_TTL_MS) return;
   const heavy = ['selfie-data','doc-id-front','doc-id-back','doc-ssn','doc-food','doc-tax-forms','signature-data','handbook-signed-pdf'];
   let hadPII = false;
-  heavy.forEach(k => { if (s[k]) { delete s[k]; hadPII = true; } });
-  ['hire-name','hire-phone','hire-dob','hire-startdate'].forEach(k => delete s[k]);
+  [...heavy, 'hire-name', 'hire-phone', 'hire-dob', 'hire-startdate', ...CONTACT_KEYS].forEach(k => { if (s[k]) { delete s[k]; hadPII = true; } });
   if (hadPII) { s['abandoned-purge-at'] = new Date().toISOString(); setState(s); }
 }
 
@@ -1135,11 +1161,14 @@ function ingestUrlParams() {
 function getLang() { return document.body.getAttribute('data-lang') || 'en'; }
 function setLang(l) {
   document.body.setAttribute('data-lang', l);
+  document.documentElement.lang = l;   // so that a screen reader reads Spanish as Spanish
   document.getElementById('lang-en').classList.toggle('active', l === 'en');
   document.getElementById('lang-es').classList.toggle('active', l === 'es');
   patchState({ lang: l });
   renderReadOnly();
   renderTopAndHero();
+  renderContact();
+  renderNotices();
   renderDocCards();
   renderAckCards();
   renderVerifyList();
@@ -1187,6 +1216,9 @@ function getCurrentPage() {
   return Math.max(1, Math.min(TOTAL_PAGES, parseInt(s.page || '1', 10)));
 }
 
+// Page 3 asks about the person named on page 2: with nobody named there is nothing to ask.
+function pageFrom(n, step) { n += step; return n === 3 && !contactNamed(getState()) ? n + step : n; }
+
 function showPage(n) {
   n = Math.max(1, Math.min(TOTAL_PAGES, n));
   patchState({ page: n });
@@ -1194,9 +1226,9 @@ function showPage(n) {
     el.hidden = (parseInt(el.getAttribute('data-page'), 10) !== n);
   });
   document.querySelectorAll('.step').forEach(el => {
-    const sn = parseInt(el.getAttribute('data-step'), 10);
-    el.classList.toggle('active', sn === n);
-    el.classList.toggle('done', sn < n);
+    const sn = parseInt(el.getAttribute('data-step'), 10), at = n === 3 ? 2 : n;   // pages 2 and 3 are one step
+    el.classList.toggle('active', sn === at);
+    el.classList.toggle('done', sn < at);
   });
   document.getElementById('btn-back').disabled = (n === 1);
   const nextBtn = document.getElementById('btn-next');
@@ -1204,9 +1236,10 @@ function showPage(n) {
   else if (n === TOTAL_PAGES - 1) nextBtn.innerHTML = '<span lang="en">Review →</span><span lang="es">Revisar →</span>';
   else nextBtn.innerHTML = '<span lang="en">Next →</span><span lang="es">Siguiente →</span>';
 
-  if (n === 2) renderSelfie();
-  if (n === 3) renderDocCards();
-  if (n === 4) initSignaturePage();
+  if (n === 2 || n === 3) renderContact();
+  if (n === 4) renderSelfie();
+  if (n === 5) { renderNotices(); renderDocCards(); }
+  if (n === 6) initSignaturePage();
   if (n === TOTAL_PAGES) { renderVerifyList(); renderThumbnails(); renderHelpNames(); }
   evaluateNext();
   window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -1218,21 +1251,16 @@ function goPrev() {
     alert(getLang() === 'en' ? 'This intake is complete and its data was erased. Tap "Start over" to begin a new one.' : 'Este proceso terminó y sus datos fueron borrados. Toca "Empezar de nuevo" para uno nuevo.');
     return;
   }
-  if (n > 1) showPage(n - 1);
+  if (n > 1) showPage(pageFrom(n, -1));
 }
 async function goNext() {
   const n = getCurrentPage();
   if (n < TOTAL_PAGES) {
-    if (canAdvanceFrom(n)) {
-      // Leaving Page 4 (handbook+sign) → try to embed signature into the handbook PDF
-      if (n === 4) {
-        await tryGenerateSignedHandbook();
-      }
-      showPage(n + 1);
-    } else if (n === 1) {
-      const h = document.getElementById('page1-hint');
-      if (h) h.hidden = false;
-    }
+    const missing = missingOn(n);
+    if (missing) { showMissing(missing); return; }
+    // Leaving the Sign page → try to embed signature into the handbook PDF
+    if (n === 6) await tryGenerateSignedHandbook();
+    showPage(pageFrom(n, 1));
   } else {
     alert(getLang() === 'en' ? 'You can close this page now. See you on Day 1!' : 'Puedes cerrar esta página. ¡Te vemos el Día 1!');
   }
@@ -1259,19 +1287,21 @@ async function tryGenerateSignedHandbook() {
 // underline a fixed distance below the top of a fresh final page, so ESIGN_LINE_Y is stable
 // across documents and survives the docx→PDF (Pages) conversion.
 const ESIGN_LINE_Y = 626;
-// `at`: a document whose underline sits elsewhere says so (the arbitration agreement since 12-23-2026).
-async function stampEsignOnPage(pdfDoc, page, font, s, termsText, at = {}) {
+// A document whose underline sits elsewhere says so here: y = the line, dateX = where the date starts. The key is the file name, or
+// "<company folder>/<file name>" for one company's own. After the papers are rebuilt, sign-lines.py (tools/hub-kept/papers-1224) prints both.
+const SIGN_AT = { '01_Handbook.pdf': { y: 617, dateX: 400 }, '02_Arbitration_EN.pdf': { y: 617, dateX: 400 }, '03_Arbitration_ES.pdf': { y: 617, dateX: 400 }, '04_Offer_Letter.pdf': { y: 617, dateX: 400 },
+  '08_Handbook_ES.pdf': { y: 617, dateX: 400 }, '09_Offer_Letter_ES.pdf': { y: 617, dateX: 400 }, '04_JechiInc_Bowld_Albany_Spoon/08_Handbook_ES.pdf': { y: 618, dateX: 400 } };
+function signAt(store, file) { return SIGN_AT[store.entityFolder + '/' + file] || SIGN_AT[file]; }
+// terms = lines printed below the signature labels (the offer letter's Confirmed Terms).
+async function stampEsignOnPage(pdfDoc, page, font, s, terms = [], at = {}) {
   const { rgb } = PDFLib, lineY = at.y || ESIGN_LINE_Y;
   if (!s['signature-data'] || !page) return;
   try {
     const sigImg = await pdfDoc.embedPng(dataUrlToUint8Array(s['signature-data']));
     const targetW = 170, r = targetW / sigImg.width, h = sigImg.height * r;
     page.drawImage(sigImg, { x: 80, y: lineY, width: targetW, height: h });
-    page.drawText(new Date().toLocaleDateString('en-US'), { x: at.dateX || 360, y: lineY + (at.y ? 3 : 6), size: 11, font });
-    // Optional per-hire confirmed-terms line, drawn below the signature labels (clear space).
-    if (termsText) {
-      page.drawText(termsText, { x: 80, y: lineY - 48, size: 9, font, color: rgb(0.1, 0.1, 0.1) });
-    }
+    page.drawText(laDate(s['signature-at']), { x: at.dateX || 360, y: lineY + (at.y ? 3 : 6), size: 11, font });
+    terms.forEach((line, i) => page.drawText(line, { x: 80, y: lineY - 48 - i * 14, size: i ? 10 : 11, font, color: rgb(0.1, 0.1, 0.1) }));
   } catch (e) { console.warn('e-sign stamp failed:', e); }
 }
 
@@ -1282,18 +1312,18 @@ async function generateSignedHandbook() {
   if (!store.handbookUrl) return null;
   if (!s["signature-data"]) return null;
   // Require ALL acknowledgments before generating a signed packet.
-  if (!ACK_ITEMS.every(a => !!s[a.key])) return null;
+  if (!ACK_ITEMS.every(a => !!s[a.key]) || !s['read-notices']) return null;
   if (typeof PDFLib === 'undefined') return null;
 
   const { PDFDocument, StandardFonts, rgb } = PDFLib;
   // Spanish hires sign the Spanish handbook (courtesy translation; English controls).
   // Falls back to the English handbook if the ES file isn't available.
   const esLang = (s['lang'] === 'es');
-  let handbookBytes = null;
+  let handbookBytes = null, handbookFile = '01_Handbook.pdf';
   if (esLang && store.entityFolder) {
     try {
       const resEs = await fetch(storeDocUrl(store, '08_Handbook_ES.pdf'));
-      if (resEs.ok) handbookBytes = await resEs.arrayBuffer();
+      if (resEs.ok) { handbookBytes = await resEs.arrayBuffer(); handbookFile = '08_Handbook_ES.pdf'; }
     } catch (e) { /* fall through to English */ }
   }
   if (!handbookBytes) {
@@ -1329,7 +1359,7 @@ async function generateSignedHandbook() {
   // Stamp the employee signature onto the handbook's OWN acknowledgment signature line
   // (the esignBlock page is the handbook's current last page, before we append the summary).
   try {
-    await stampEsignOnPage(pdfDoc, pdfDoc.getPage(pdfDoc.getPageCount() - 1), font, s);
+    await stampEsignOnPage(pdfDoc, pdfDoc.getPage(pdfDoc.getPageCount() - 1), font, s, [], signAt(store, handbookFile));
   } catch (e) { console.warn('handbook esign stamp failed:', e); }
 
   const W = 612, H = 792;
@@ -1337,7 +1367,7 @@ async function generateSignedHandbook() {
   const T = esLang ? {
     header: 'RECONOCIMIENTOS Y FIRMA DEL EMPLEADO',
     name: 'Nombre', phone: 'Teléfono', dob: 'Fecha de nacimiento', start: 'Fecha de inicio', store: 'Restaurante',
-    llc: 'LLC operadora', manager: 'Gerente', signedAt: 'Firmado (UTC)',
+    llc: 'LLC operadora', manager: 'Gerente', signedAt: 'Firmado el', zone: ' (hora de Los Ángeles)', notices: 'AVISOS Y FOLLETOS QUE HE LEÍDO', wageKo: 'Aviso salarial en coreano',
     wtpn: 'AVISO DE PREVENCIÓN DE ROBO DE SALARIOS (CA Labor Code 2810.5)',
     notProvided: '— (aún no proporcionado por el gerente)',
     acks: 'RECONOCIMIENTOS', sig: 'FIRMA',
@@ -1347,7 +1377,7 @@ async function generateSignedHandbook() {
   } : {
     header: 'EMPLOYEE ACKNOWLEDGMENTS & SIGNATURE',
     name: 'Name', phone: 'Phone', dob: 'Date of birth', start: 'Start date', store: 'Store',
-    llc: 'Operating LLC', manager: 'Manager', signedAt: 'Signed at (UTC)',
+    llc: 'Operating LLC', manager: 'Manager', signedAt: 'Signed at', zone: ' (Los Angeles time)', notices: 'NOTICES AND PAMPHLETS I HAVE READ', wageKo: 'Wage notice in Korean',
     wtpn: 'WAGE THEFT PREVENTION NOTICE (CA Labor Code 2810.5)',
     notProvided: '— (not yet provided by manager)',
     acks: 'ACKNOWLEDGMENTS', sig: 'SIGNATURE',
@@ -1377,11 +1407,11 @@ async function generateSignedHandbook() {
     [T.store,          store.name],
     [T.llc,            store.legalEntity],
     [T.manager,        s["mgr_manager"] || '-'],
-    [T.signedAt,       new Date().toISOString()]
+    [T.signedAt,       laTime(s['signature-at']) + T.zone]
   ];
   fields.forEach(([k, v]) => {
     page.drawText(k + ':', { x: 50, y, size: 9.5, font: fontBold });
-    page.drawText(String(v), { x: 145, y, size: 9.5, font });
+    page.drawText(String(v), { x: 160, y, size: 9.5, font });
     y -= 13;
   });
   y -= 10;
@@ -1394,8 +1424,7 @@ async function generateSignedHandbook() {
     const v = r.value;
     const out = isPlaceholder(v) ? T.notProvided : String(v);
     page.drawText((esLang && r.labelEs ? r.labelEs : r.labelEn) + ':', { x: 50, y, size: 9, font: fontBold });
-    page.drawText(out, { x: 200, y, size: 9, font });
-    y -= 12;
+    wrapText(out, l => font.widthOfTextAtSize(l, 9) <= W - 265).forEach(l => { page.drawText(l, { x: 215, y, size: 9, font }); y -= 12; });
   });
   y -= 10;
 
@@ -1422,6 +1451,18 @@ async function generateSignedHandbook() {
   }
   y -= 10;
 
+  // Notices and pamphlets, each by name with the day it was read (the Korean wage notice: the day it was opened)
+  page.drawText(T.notices, { x: 50, y, size: 10, font: fontBold });
+  y -= 14;
+  const given = noticesFor(store).map(n => (esLang ? n.es : n.en).name + ' — ' + laDate(s['read-notices']));
+  if (s['opened-wage-ko']) given.push(T.wageKo + ' — ' + laDate(s['opened-wage-ko']));
+  given.forEach(line => {
+    if (y < 60) { page = newAckPage(); y = H - 80; }
+    page.drawText('[X] ' + line, { x: 50, y, size: 9.5, font });
+    y -= 13;
+  });
+  y -= 10;
+
   // Signature block
   if (y < 200) { page = newAckPage(); y = H - 80; }
   page.drawText(T.sig, { x: 50, y, size: 11, font: fontBold });
@@ -1440,7 +1481,7 @@ async function generateSignedHandbook() {
   y -= 12;
   page.drawText(T.sigLabel, { x: 50, y, size: 8, font, color: rgb(0.4,0.4,0.4) });
   y -= 12;
-  page.drawText(T.signed + ': ' + (s["hire-name"] || '-') + '   |   ' + T.date + ': ' + new Date().toLocaleDateString('en-US'), { x: 50, y, size: 9, font });
+  page.drawText(T.signed + ': ' + (s["hire-name"] || '-') + '   |   ' + T.date + ': ' + laDate(s['signature-at']), { x: 50, y, size: 9, font });
   y -= 16;
   page.drawText(T.viaApp, { x: 50, y, size: 8, font, color: rgb(0.4,0.4,0.4) });
 
@@ -1484,8 +1525,9 @@ async function generateConsolidatedPdf() {
   let y = H - 60;
 
   cover.drawText('NEW HIRE INTAKE PACKET', { x: 50, y, size: 9, font: fontBold, color: rgb(0.45, 0.45, 0.45) });
-  y -= 20;
-  cover.drawText(s["hire-name"] || '(no name)', { x: 50, y, size: 24, font: fontBold });
+  y -= 26;
+  const who = s["hire-name"] || '(no name)';
+  cover.drawText(who, { x: 50, y, size: Math.min(24, (W - 100) / fontBold.widthOfTextAtSize(who, 1)), font: fontBold });   // a long name gets smaller letters
   y -= 24;
   cover.drawText(store.name + ' · ' + (role ? role.en : (s["mgr_role"] || '—')), { x: 50, y, size: 12, font, color: rgb(0.35, 0.35, 0.35) });
   y -= 28;
@@ -1527,9 +1569,7 @@ async function generateConsolidatedPdf() {
 
   cover.drawText('SUBMITTED', { x: 50, y, size: 9, font: fontBold, color: rgb(0.4, 0.4, 0.4) });
   y -= 14;
-  // 'en-US' is REQUIRED here: on Korean-locale phones toLocaleString() emits 오전/오후,
-  // which the WinAnsi PDF font cannot encode (real crash, 2026-07-04).
-  cover.drawText(new Date().toLocaleString('en-US'), { x: 50, y, size: 10, font });
+  cover.drawText(laTime(), { x: 50, y, size: 10, font });
   y -= 24;
 
   cover.drawLine({ start: { x: 50, y }, end: { x: W - 50, y }, thickness: 0.6, color: rgb(0.85, 0.85, 0.85) });
@@ -1546,14 +1586,14 @@ async function generateConsolidatedPdf() {
     { key: 'doc-food', label: 'California Food Handler Card' },
     { key: 'doc-tax-forms', label: 'Signed tax forms (I-9, W-4, DE 4)' },
     { key: 'handbook-signed-pdf', label: 'Signed Handbook + acknowledgments + companion documents (Arbitration, Offer Letter, New Hire Forms/Wage Notice, PTO, WVPP) appended below' },
-    { key: 'signature-data', label: 'Standalone digital signature (handbook PDF unavailable)' }
+    { key: 'signature-data', label: 'Standalone digital signature (handbook PDF unavailable)' },
+    { key: s['ec-none'] ? 'ec-none' : 'ec-tell', label: 'Emergency contact (on its own page)' }
   ];
   let submittedCount = 0;
   submittedItems.forEach(it => {
     if (!s[it.key]) return;
     if (it.key === 'signature-data' && s['handbook-signed-pdf']) return;
-    cover.drawText('  [X]  ' + it.label, { x: 50, y, size: 10, font, color: rgb(0, 0, 0) });
-    y -= 13;
+    wrapText(it.label, 85).forEach((line, idx) => { cover.drawText((idx ? '         ' : '  [X]  ') + line, { x: 50, y, size: 10, font, color: rgb(0, 0, 0) }); y -= 13; });
     submittedCount++;
   });
   if (submittedCount === 0) {
@@ -1580,7 +1620,6 @@ async function generateConsolidatedPdf() {
   }
   pendingItems.push('I-9 Section 2 (employer verification of original docs in person - within 3 days of hire)');
   pendingItems.push('Direct Deposit setup - N/A (this LLC issues paper checks via CPA)');
-  pendingItems.push('Emergency contact form (manager-provided form, signed Day 1)');
   pendingItems.push('Day 1 in-person signatures - employee re-signs in ink + officer countersigns (LAST PAGE of this packet - print it)');
   pendingItems.forEach(item => {
     const lines = wrapText(item, 90);
@@ -1654,6 +1693,8 @@ async function generateConsolidatedPdf() {
     } catch (err) {}
   }
 
+  if (contactDone(s)) await drawContactPage(out, font, fontBold, s, store);
+
   // ============ COMPANION DOCUMENTS (arbitration, offer, forms, PTO, WVPP) ============
   // Append the per-entity companion PDFs the employee acknowledged, so the manager gets the
   // full signed set in one packet. The employee's acknowledgment + signature are recorded on
@@ -1662,7 +1703,7 @@ async function generateConsolidatedPdf() {
     // esign: true → this document has an esignBlock signature page (from the generator); after
     // merging, stamp the employee's e-signature directly on that document's own signature line.
     const companions = [
-      { ackKey: 'ack-arbitration', file: (s['lang'] === 'es') ? '03_Arbitration_ES.pdf' : '02_Arbitration_EN.pdf', label: 'MUTUAL ARBITRATION AGREEMENT', esign: true, at: { y: 617, dateX: 400 } },
+      { ackKey: 'ack-arbitration', file: (s['lang'] === 'es') ? '03_Arbitration_ES.pdf' : '02_Arbitration_EN.pdf', label: 'MUTUAL ARBITRATION AGREEMENT', esign: true },
       { ackKey: 'ack-offer',  file: (s['lang'] === 'es') ? '09_Offer_Letter_ES.pdf' : '04_Offer_Letter.pdf', label: 'AT-WILL OFFER LETTER', esign: true },
       { ackKey: 'ack-forms',  file: '05_New_Hire_Forms_EN_ES.pdf',  label: 'NEW HIRE FORMS & WAGE NOTICE' },
       { ackKey: 'ack-pto',    file: (s['lang'] === 'es') ? '10_PTO_Vacation_Policy_ES.pdf' : '06_PTO_Vacation_Policy.pdf', label: 'PTO / VACATION POLICY' },
@@ -1676,7 +1717,8 @@ async function generateConsolidatedPdf() {
       const div = out.addPage([W, H]);
       div.drawText('ACKNOWLEDGED DOCUMENT', { x: 50, y: H - 70, size: 9, font: fontBold, color: rgb(0.45, 0.45, 0.45) });
       div.drawText(c.label, { x: 50, y: H - 92, size: 16, font: fontBold });
-      div.drawText('Acknowledged by ' + (s['hire-name'] || '-') + (c.esign ? ' — signed on the document\'s own signature line.' : ' — receipt acknowledged on the summary page in this packet.'), { x: 50, y: H - 114, size: 10, font, color: rgb(0.3, 0.3, 0.3) });
+      wrapText('Acknowledged by ' + (s['hire-name'] || '-') + (c.esign ? ' — signed on the document\'s own signature line.' : ' — receipt acknowledged on the summary page in this packet.'), l => font.widthOfTextAtSize(l, 10) <= W - 100)
+        .forEach((l, i) => div.drawText(l, { x: 50, y: H - 114 - i * 14, size: 10, font, color: rgb(0.3, 0.3, 0.3) }));
       try {
         const res = await fetch(url);
         if (!res.ok) throw new Error('HTTP ' + res.status);
@@ -1685,17 +1727,18 @@ async function generateConsolidatedPdf() {
         const pages = await out.copyPages(doc, doc.getPageIndices());
         pages.forEach(p => out.addPage(p));
         // Stamp the e-signature on this document's own signature line (last page = esignBlock page).
-        // For the offer letter, also stamp the confirmed per-hire terms (position, pay, start date).
+        // The offer letter has no blanks: it points to the "Confirmed Terms" on this page, in the letter's own words.
         if (c.esign && pages.length) {
-          let terms = null;
+          let terms = [];
           if (c.ackKey === 'ack-offer') {
-            const role = ROLES[s['mgr_role']];
-            const pr = parseFloat(s['mgr_payRate']);
-            terms = 'Confirmed terms — Position: ' + (role ? role.en : (s['mgr_role'] || '-'))
-                  + (isFinite(pr) ? '  ·  Pay: $' + pr.toFixed(2) + '/hr (OT $' + (pr * 1.5).toFixed(2) + ')' : '')
-                  + (s['hire-startdate'] ? '  ·  Start: ' + s['hire-startdate'] : '');
+            const es = s['lang'] === 'es', role = ROLES[s['mgr_role']], pr = parseFloat(s['mgr_payRate']), usd = n => '$' + n.toFixed(2);
+            const pay = !isFinite(pr) ? (es ? 'sin confirmar, pregúntale a tu gerente' : 'not confirmed, ask your manager')
+              : es ? usd(pr) + ' por hora (hora extra: ' + usd(pr * 1.5) + ' por hora)' : usd(pr) + ' per hour (overtime: ' + usd(pr * 1.5) + ' per hour)';
+            const v = [s['hire-name'] || '-', role ? (es ? role.es : role.en) : (s['mgr_role'] || '-'), pay, s['hire-startdate'] || '-', store.name + ' — ' + store.legalEntity];
+            terms = es ? ['Términos Confirmados (Confirmed Terms)', 'Nombre: ' + v[0], 'Puesto: ' + v[1], 'Pago: ' + v[2], 'Fecha de inicio: ' + v[3], 'Restaurante: ' + v[4]]
+                       : ['Confirmed Terms', 'Name: ' + v[0], 'Position: ' + v[1], 'Pay: ' + v[2], 'Start date: ' + v[3], 'Restaurant: ' + v[4]];
           }
-          await stampEsignOnPage(out, pages[pages.length - 1], font, s, terms, c.at);
+          await stampEsignOnPage(out, pages[pages.length - 1], font, s, terms, signAt(store, c.file));
         }
       } catch (err) {
         console.warn('Could not append companion doc ' + c.file + ':', err);
@@ -1713,19 +1756,18 @@ async function generateConsolidatedPdf() {
     let ay = H - 60;
     ap.drawText('ELECTRONIC SIGNATURE AUDIT TRAIL', { x: 50, y: ay, size: 13, font: fontBold }); ay -= 16;
     ap.drawText('Recorded automatically by the company\'s new-hire intake app on the employee\'s device.', { x: 50, y: ay, size: 8.5, font, color: rgb(0.4, 0.4, 0.4) }); ay -= 20;
-    const fmt = (iso) => { try { return iso ? new Date(iso).toLocaleString('en-US') : '-'; } catch (e) { return iso || '-'; } };
+    const fmt = (iso) => iso ? laTime(iso) : '-';
     const meta = [
       ['Employee', s['hire-name'] || '-'],
       ['Store / Entity', store.name + '  /  ' + store.legalEntity],
       ['Signature drawn at', fmt(s['signature-at'])],
-      ['Packet assembled at', new Date().toLocaleString('en-US')],
+      ['Packet assembled at', laTime() + ' (all times: Los Angeles)'],
       ['Pay rate on manager link', s['mgr_payRate'] ? ('$' + s['mgr_payRate'] + '/hr — as supplied in the manager link (confirm in person)') : (s['mgr_payRate_invalid'] ? 'REJECTED (link checksum mismatch — possible URL edit)' : 'not provided')],
       ['Device / browser', (navigator.userAgent || '-').slice(0, 95)]
     ];
     meta.forEach(([k, v]) => {
       ap.drawText(k + ':', { x: 50, y: ay, size: 9, font: fontBold });
-      ap.drawText(String(v), { x: 190, y: ay, size: 9, font });
-      ay -= 13;
+      wrapText(String(v), l => font.widthOfTextAtSize(l, 9) <= W - 240).forEach(l => { ap.drawText(l, { x: 190, y: ay, size: 9, font }); ay -= 13; });
     });
     ay -= 10;
     ap.drawText('ITEM-BY-ITEM ACKNOWLEDGMENTS', { x: 50, y: ay, size: 10, font: fontBold }); ay -= 14;
@@ -1735,6 +1777,12 @@ async function generateConsolidatedPdf() {
       const line = 'Checked: ' + fmt(s['ackts-' + item.key]) + (item.doc ? ('    |    Document opened: ' + (opened ? fmt(opened) : 'not opened in app')) : '');
       ap.drawText(line, { x: 62, y: ay, size: 8, font, color: rgb(0.25, 0.25, 0.25) }); ay -= 13;
       if (ay < 90) break;
+    }
+    ay -= 8;
+    ap.drawText('NOTICES AND PAMPHLETS', { x: 50, y: ay, size: 10, font: fontBold }); ay -= 14;
+    for (const n of noticesFor(store)) {
+      const opened = s['opened-n-' + n.key];
+      ap.drawText(n.en.name + '    |    Read: ' + fmt(s['read-notices']) + (opened ? '    |    Opened: ' + fmt(opened) : ''), { x: 62, y: ay, size: 8, font, color: rgb(0.25, 0.25, 0.25) }); ay -= 12;
     }
   }
 
@@ -1763,9 +1811,9 @@ async function generateConsolidatedPdf() {
     // AND the controlling English text is on the same page).
     const dayEs = (s['lang'] === 'es');
     cp.drawText(dayEs ? '1.  CONFIRMACIÓN DEL EMPLEADO (en persona)' : '1.  EMPLOYEE CONFIRMATION (in person)', { x: 50, y: cy, size: 11, font: fontBold }); cy -= 16;
-    const confirmEn = 'I, ' + (s['hire-name'] || '________________') + ', confirm in person that I electronically signed this intake packet on ' + new Date().toLocaleDateString('en-US') + ', and I re-affirm each acknowledgment in it — including the Employee Handbook acknowledgment, the Mutual Arbitration Agreement, and the At-Will Offer Letter. The electronic signature in this packet is mine.';
+    const confirmEn = 'I, ' + (s['hire-name'] || '________________') + ', confirm in person that I electronically signed this intake packet on ' + laDate(s['signature-at']) + ', and I re-affirm each acknowledgment in it — including the Employee Handbook acknowledgment, the Mutual Arbitration Agreement, and the At-Will Offer Letter. The electronic signature in this packet is mine.';
     if (dayEs) {
-      const confirmEs = 'Yo, ' + (s['hire-name'] || '________________') + ', confirmo en persona que firmé electrónicamente este paquete de ingreso el ' + new Date().toLocaleDateString('en-US') + ', y reafirmo cada reconocimiento en él — incluyendo el acuse del Manual del Empleado, el Acuerdo Mutuo de Arbitraje y la Carta de Oferta de empleo a voluntad. La firma electrónica en este paquete es mía.';
+      const confirmEs = 'Yo, ' + (s['hire-name'] || '________________') + ', confirmo en persona que firmé electrónicamente este paquete de ingreso el ' + laDate(s['signature-at']) + ', y reafirmo cada reconocimiento en él — incluyendo el acuse del Manual del Empleado, el Acuerdo Mutuo de Arbitraje y la Carta de Oferta de empleo a voluntad. La firma electrónica en este paquete es mía.';
       wrapText(confirmEs, 92).forEach(line => { cp.drawText(line, { x: 50, y: cy, size: 10, font }); cy -= 14; });
       cy -= 4;
       wrapText('(English original) ' + confirmEn, 110).forEach(line => { cp.drawText(line, { x: 50, y: cy, size: 8, font, color: rgb(0.4, 0.4, 0.4) }); cy -= 11; });
@@ -1786,7 +1834,7 @@ async function generateConsolidatedPdf() {
     cy -= 12;
     cp.drawText('Printed name and title', { x: 50, y: cy, size: 8, font, color: rgb(0.35, 0.35, 0.35) });
     cy -= 26;
-    cp.drawText('Employee: ' + (s['hire-name'] || '-') + '    |    E-signed: ' + new Date().toLocaleDateString('en-US') + '    |    Store: ' + store.name, { x: 50, y: cy, size: 9, font });
+    cp.drawText('Employee: ' + (s['hire-name'] || '-') + '    |    E-signed: ' + laDate(s['signature-at']) + '    |    Store: ' + store.name, { x: 50, y: cy, size: 9, font });
     cy -= 14;
     cp.drawText('File this signed page with the packet in the entity\'s personnel records. Do not distribute.', { x: 50, y: cy, size: 8, font, color: rgb(0.4, 0.4, 0.4) });
   }
@@ -1814,12 +1862,48 @@ async function drawImagePage(pdfDoc, font, fontBold, label, subtitle, dataUrl, W
   }
 }
 
-function wrapText(text, maxChars) {
+// The emergency contact and the choice about arrest or detention (Labor Code 1555): this page of the packet and nowhere else.
+// For a Spanish hire every line has the English under it, so that the manager can read it too.
+async function drawContactPage(pdfDoc, font, fontBold, s, store) {
+  const { rgb } = PDFLib, page = pdfDoc.addPage([612, 792]), es = s['lang'] === 'es';
+  let y = 736;
+  const put = (text, size, f, color) => wrapText(text, l => f.widthOfTextAtSize(l, size) <= 512).forEach(l => { page.drawText(l, { x: 50, y, size, font: f, color }); y -= size + 4; });
+  const line = (en, esText, size = 11, f = font) => {
+    put(es ? esText : en, size, f, rgb(0, 0, 0));
+    if (es) put(en, 8.5, font, rgb(0.35, 0.35, 0.35));
+    y -= 4;
+  };
+  line('EMERGENCY CONTACT', 'CONTACTO DE EMERGENCIA', 14, fontBold);
+  put("Private. Manager: keep this page in the employee's own file. The employee can change it at any time by telling you.", 8.5, font, rgb(0.35, 0.35, 0.35)); y -= 12;
+  put((es ? 'Empleado / Employee: ' : 'Employee: ') + (s['hire-name'] || '-'), 11, font, rgb(0, 0, 0));
+  put((es ? 'Restaurante / Restaurant: ' : 'Restaurant: ') + store.name + ' — ' + store.legalEntity, 11, font, rgb(0, 0, 0)); y -= 14;
+  line('WHO TO CALL', 'A QUIÉN LLAMAR', 11, fontBold);
+  if (s['ec-none']) line('[X] I do not want to name anyone.', '[X] No quiero dar el nombre de nadie.');
+  else {
+    put((es ? 'Nombre / Name: ' : 'Name: ') + (s['ec-name'] || '-'), 11, font, rgb(0, 0, 0));
+    put((es ? 'Quién es / Relation: ' : 'Relation: ') + (s['ec-relation'] || '-'), 11, font, rgb(0, 0, 0));
+    put((es ? 'Teléfono / Phone: ' : 'Phone: ') + (s['ec-phone'] || '-'), 11, font, rgb(0, 0, 0)); y -= 14;
+    line('IF I AM ARRESTED OR DETAINED, TELL THIS PERSON? (Labor Code 1555)', 'SI ME ARRESTAN O ME DETIENEN, ¿AVISARLE A ESTA PERSONA? (Código Laboral 1555)', 11, fontBold);
+    Object.keys(EC_TELL).forEach(k => { const x = s['ec-tell'] === k ? '[X] ' : '[  ] '; line(x + EC_TELL[k].en, x + EC_TELL[k].es); });
+  }
+  y -= 10;
+  line('I can change this at any time by telling my manager.', 'Puedo cambiar esto cuando quiera, diciéndoselo a mi gerente.');
+  y -= 80;
+  page.drawLine({ start: { x: 72, y }, end: { x: 320, y }, thickness: 1, color: rgb(0, 0, 0) });
+  page.drawLine({ start: { x: 350, y }, end: { x: 470, y }, thickness: 1, color: rgb(0, 0, 0) });
+  await stampEsignOnPage(pdfDoc, page, font, s, [], { y: y + 2, dateX: 360 });
+  page.drawText(es ? 'Firma del empleado / Employee signature' : 'Employee signature', { x: 72, y: y - 12, size: 8, font });
+  page.drawText(es ? 'Fecha / Date' : 'Date', { x: 350, y: y - 12, size: 8, font });
+}
+
+// max = how many characters fit, or a test that says whether a line still fits
+function wrapText(text, max) {
+  const fits = typeof max === 'function' ? max : l => l.length <= max;
   const words = text.split(' ');
   const lines = [];
   let cur = '';
   for (const w of words) {
-    if ((cur + ' ' + w).trim().length > maxChars) {
+    if (!fits((cur + ' ' + w).trim())) {
       if (cur) lines.push(cur);
       cur = w;
     } else {
@@ -1830,35 +1914,88 @@ function wrapText(text, maxChars) {
   return lines;
 }
 
-function canAdvanceFrom(n) {
-  const s = getState();
-  if (n === 1) return !!(s["hire-name"] && winAnsiOk(s["hire-name"]) && s["hire-phone"] && s["hire-dob"] && s["hire-startdate"]);
-  if (n === 2) return !!s["selfie-data"];
-  if (n === 3) return DOC_SLOTS.filter(d => d.required).every(d => !!s[d.key]);
-  if (n === 4) return ACK_ITEMS.every(a => !!s[a.key]) && !!s["signature-data"];
-  return true;
+// What still has to be done on page n: [id of the field or card, English, Spanish]. null = the page is complete.
+function missingOn(n) {
+  const s = getState(), first = list => list.find(x => x) || null;
+  if (n === 1) return first([
+    !(s["hire-name"] && winAnsiOk(s["hire-name"])) && ['hire-name', 'Write your full name in English letters, as on your ID.', 'Escribe tu nombre completo con letras en inglés, como en tu ID.'],
+    !s["hire-phone"] && ['hire-phone', 'Write your phone number.', 'Escribe tu número de teléfono.'],
+    !s["hire-dob"] && ['hire-dob', 'Choose your date of birth.', 'Elige tu fecha de nacimiento.'],
+    !s["hire-startdate"] && ['hire-startdate', 'Choose your first day of work. Not sure? Ask your manager.', 'Elige tu primer día de trabajo. ¿No sabes? Pregúntale a tu gerente.']]);
+  if (n === 2 && s['ec-none']) return null;
+  if (n === 2) return first([
+    ...['ec-name', 'ec-relation', 'ec-phone'].map(k => !winAnsiOk(s[k]) && [k, 'Use English letters here, so that the paper can print it.', 'Usa letras como A, B, C aquí, para que se pueda imprimir.']),
+    !contactNamed(s) && ['ec-name', 'Write a name or a phone number, or tick “I do not want to name anyone”.', 'Escribe un nombre o un teléfono, o marca “No quiero dar el nombre de nadie”.']]);
+  if (n === 3) return s['ec-tell'] ? null : ['ec-answers', 'Choose one of the three answers.', 'Elige una de las tres respuestas.'];
+  if (n === 4) return s["selfie-data"] ? null : ['selfie-preview-wrap', 'Take a selfie or pick a photo to go on.', 'Toma un selfie o elige una foto para continuar.'];
+  if (n === 5) return first([
+    !s['read-notices'] && ['notices-tick', 'Read these, then tick this box.', 'Lee esto y luego marca esta casilla.'],
+    ...DOC_SLOTS.map(d => d.required && !s[d.key] && ['card-' + d.key, 'This one is still missing: take a photo or pick a file.', 'Este todavía falta: toma una foto o elige un archivo.'])]);
+  if (n === 6) return first([
+    ...ACK_ITEMS.map(a => !s[a.key] && ['card-' + a.key, a.doc && !s['opened-' + a.key] ? 'Open this document, then tick its box.' : 'Tick this box to go on.', a.doc && !s['opened-' + a.key] ? 'Abre este documento y luego marca su casilla.' : 'Marca esta casilla para continuar.']),
+    !s["signature-data"] && ['sig-wrap', 'Sign in the box with your finger.', 'Firma en el cuadro con el dedo.']]);
+  return null;
 }
-
-function evaluateNext() {
-  const n = getCurrentPage();
-  const ok = canAdvanceFrom(n);
-  document.getElementById('btn-next').disabled = !ok && n < TOTAL_PAGES;
-  if (n === 1) { const h = document.getElementById('page1-hint'); if (h && ok) h.hidden = true; }
+function clearMissing() {
+  const e = document.getElementById('err'); if (e) e.remove();
+  document.querySelectorAll('[aria-invalid]').forEach(x => { x.removeAttribute('aria-invalid'); x.removeAttribute('aria-describedby'); });
 }
+function showMissing([id, en, es]) {
+  clearMissing();
+  const el = document.getElementById(id);
+  el.insertAdjacentHTML('afterend', '<p id="err" class="err" role="alert"><span lang="en">⚠️ ' + escapeHtml(en) + '</span><span lang="es">⚠️ ' + escapeHtml(es) + '</span></p>');
+  if (el.matches('input')) { el.setAttribute('aria-invalid', 'true'); el.setAttribute('aria-describedby', 'err'); el.focus({ preventScroll: true }); }
+  document.getElementById('err').scrollIntoView({ block: 'center', behavior: 'smooth' });
+}
+// Next is never greyed out: tapped too early, it says what is missing, next to it. Every change takes that line away again.
+function evaluateNext() { clearMissing(); document.getElementById('btn-next').disabled = false; }
 
-// ============ PAGE 1 ============
+// ============ EMERGENCY CONTACT ============
+function contactNamed(s) { return !s['ec-none'] && !!((s['ec-name'] || '').trim() || (s['ec-phone'] || '').trim()); }
+function contactDone(s) { return !!s['ec-none'] || (contactNamed(s) && !!s['ec-tell']); }
+function renderContact() {
+  const s = getState(), lang = getLang();
+  document.getElementById('ec-none').checked = !!s['ec-none'];
+  document.getElementById('ec-fields').disabled = !!s['ec-none'];   // what was typed stays there, only greyed
+  document.getElementById('ec-person').textContent = [s['ec-name'], s['ec-relation'] && '(' + s['ec-relation'] + ')'].filter(Boolean).join(' ') + (s['ec-phone'] ? '\n' + s['ec-phone'] : '');
+  document.getElementById('ec-answers').innerHTML = Object.keys(EC_TELL).map(k => '<label class="ack-card-checkbox choice"><input type="radio" name="ec-tell" value="' + k + '"' + (s['ec-tell'] === k ? ' checked' : '') + ' onchange="onTell(this.value)" /><span>' + escapeHtml(EC_TELL[k][lang]) + '</span></label>').join('');
+}
+// An answer changed after signing: the signature was not for this answer, so the box is empty again.
+function unsign() { if (getState()['signature-data']) patchState({ 'signature-data': null, 'signature-at': null, 'handbook-signed-pdf': null }); }
+function onContactNone(on) { unsign(); patchState({ 'ec-none': on || null }); renderContact(); evaluateNext(); }
+function onTell(answer) { unsign(); patchState({ 'ec-tell': answer }); evaluateNext(); }
+
+// ============ NOTICES AND PAMPHLETS ============
+function renderNotices() {
+  const s = getState(), lang = getLang(), store = STORES.find(x => x.id === s["mgr_store"]);
+  document.getElementById('notice-rows').innerHTML = noticesFor(store).map(n => '<div class="form-row"><div class="icon">' + (s['opened-n-' + n.key] ? '✅' : n.icon) + '</div>'
+    + '<div><div class="name">' + escapeHtml(n[lang].name) + '</div><div class="desc">' + escapeHtml(n[lang].desc) + '</div></div>'
+    + '<div class="actions">' + (lang === 'es' ? ['ES', 'EN'] : ['EN', 'ES']).map((l, i) => '<a href="' + escapeAttr(n[l]) + '" target="_blank" rel="noopener"' + (i ? ' class="secondary"' : '') + ' aria-label="' + escapeAttr(l + ': ' + n[lang].name) + '" onclick="recordNoticeOpen(\'' + n.key + '\')">' + l + '</a>').join('') + '</div></div>').join('');
+  document.getElementById('cb-notices').checked = !!s['read-notices'];
+}
+// Drawn again a moment later, so that the link's own new tab is not cancelled (like recordDocOpen).
+function recordNoticeOpen(key) { patchState({ ['opened-n-' + key]: new Date().toISOString() }); setTimeout(renderNotices, 150); }
+function onNoticesRead(on) { unsign(); patchState({ 'read-notices': on ? new Date().toISOString() : null }); evaluateNext(); }
+
+// ============ TYPED FIELDS ============
+const TYPED = ['hire-name', 'hire-phone', 'hire-dob', 'hire-startdate', 'ec-name', 'ec-relation', 'ec-phone'];
 function bindInputs() {
-  ['hire-name', 'hire-phone', 'hire-dob', 'hire-startdate'].forEach(id => {
+  TYPED.forEach(id => {
     const el = document.getElementById(id);
     if (!el) return;
-    const handler = () => { patchState({ [id]: el.value }); if (id === 'hire-dob' || id === 'hire-startdate') updateMinorWarning(); if (id === 'hire-name') updateNameWarning(); evaluateNext(); };
+    el.addEventListener('keydown', e => {
+      if (e.key !== 'Enter') return;
+      const all = [...el.closest('.wizard-page').querySelectorAll('input[type="text"], input[type="tel"]')], nx = all[all.indexOf(el) + 1];
+      if (nx) nx.focus(); else el.blur();
+    });
+    const handler = () => { if ((getState()[id] || '') !== el.value) unsign(); patchState({ [id]: el.value }); if (id === 'hire-dob' || id === 'hire-startdate') updateMinorWarning(); if (id === 'hire-name') updateNameWarning(); evaluateNext(); };
     el.addEventListener('input', handler);
     el.addEventListener('change', handler);
   });
 }
 function loadInputs() {
   const s = getState();
-  ['hire-name', 'hire-phone', 'hire-dob', 'hire-startdate'].forEach(id => {
+  TYPED.forEach(id => {
     const el = document.getElementById(id);
     if (el && s[id] != null) el.value = s[id];
   });
@@ -2104,7 +2241,7 @@ function renderDocCards() {
         '</div>';
       }
     }
-    return '<div class="doc-card">' +
+    return '<div class="doc-card" id="card-' + d.key + '">' +
       '<div class="doc-card-head">' +
         '<div class="doc-card-icon">' + d.icon + '</div>' +
         '<div>' +
@@ -2136,14 +2273,14 @@ function getWageInfo() {
   const lang = getLang();
   const role = ROLES[s["mgr_role"]];
   const payRate = parseFloat(s["mgr_payRate"]);
-  const otRate = isFinite(payRate) ? (payRate * 1.5) : null;
+  const otRate = isFinite(payRate) ? (payRate * 1.5) : null, perHour = lang === 'en' ? ' / hour' : ' / hora';
   return {
     rows: [
-      { labelEn: "Regular pay rate", labelEs: "Salario regular", value: isFinite(payRate) ? '$' + payRate.toFixed(2) + ' / hour' : null },
-      { labelEn: "Overtime pay rate (1.5×)", labelEs: "Salario hora extra (1.5×)", value: otRate ? '$' + otRate.toFixed(2) + ' / hour' : null },
-      { labelEn: "Basis of pay", labelEs: "Base del pago", value: "Hourly" },
-      { labelEn: "Allowances (meal/lodging)", labelEs: "Deducciones (comida/alojamiento)", value: "None" },
-      { labelEn: "Payday", labelEs: "Día de pago", value: store && store.payday ? store.payday : null },
+      { labelEn: "Regular pay rate", labelEs: "Salario regular", value: isFinite(payRate) ? '$' + payRate.toFixed(2) + perHour : null },
+      { labelEn: "Overtime pay rate (1.5×)", labelEs: "Salario hora extra (1.5×)", value: otRate ? '$' + otRate.toFixed(2) + perHour : null },
+      { labelEn: "Basis of pay", labelEs: "Base del pago", value: lang === 'en' ? "Hourly" : "Por hora" },
+      { labelEn: "Allowances (meal/lodging)", labelEs: "Deducciones (comida/alojamiento)", value: lang === 'en' ? "None" : "Ninguna" },
+      { labelEn: "Payday", labelEs: "Día de pago", value: store && store.payday ? (lang === 'en' ? store.payday : store.payday.replace('every other Friday (bi-weekly)', 'cada dos semanas, en viernes')) : null },
       { labelEn: "Role", labelEs: "Rol", value: role ? (lang === 'en' ? role.en : role.es) : null },
       { labelEn: "Employer (operating LLC)", labelEs: "Empleador (LLC operativo)", value: store ? store.legalEntity : null },
       { labelEn: "Address", labelEs: "Dirección", value: store && store.address ? store.address : null },
@@ -2177,6 +2314,10 @@ function renderAckCardHtml(item, store, s, lang) {
         const altLabel = (lang === 'es') ? 'English' : 'Español';
         extra += ' <a class="ack-card-pdf" style="background:#fff;color:#111827;border:1px solid #d1d5db;" href="' + escapeAttr(altUrl) + '" target="_blank" rel="noopener" onclick="recordDocOpen(\'' + item.key + '\')">' + altLabel + '</a>';
       }
+      // The wage notice in Korean covers one part of the forms: it has its own line in the packet and does not unlock the box.
+      if (item.docKO) {
+        extra += ' <a class="ack-card-pdf" lang="ko" style="background:#fff;color:#111827;border:1px solid #d1d5db;" href="' + escapeAttr(storeDocUrl(store, item.docKO)) + '" target="_blank" rel="noopener" onclick="patchState({ \'opened-wage-ko\': new Date().toISOString() })">한국어 임금 통지서</a>';
+      }
     } else {
       extra += '<a class="ack-card-pdf disabled" href="#" onclick="return false;">'
             + (lang === 'en' ? '⚠ Document not available yet — ask your manager' : '⚠ Documento aún no disponible — pregunta al gerente') + '</a>';
@@ -2207,7 +2348,7 @@ function renderAckCardHtml(item, store, s, lang) {
     ? (lang === 'en' ? '🔒 Open the document above first' : '🔒 Abre el documento de arriba primero')
     : (lang === 'en' ? '✓ I have read & agree' : '✓ He leído y acepto');
 
-  return '<div class="' + cardClass + '" data-ack="' + item.key + '">'
+  return '<div class="' + cardClass + '" id="card-' + item.key + '" data-ack="' + item.key + '">'
     + '<div class="ack-card-head">'
       + '<div class="ack-card-icon">' + item.icon + '</div>'
       + '<div style="flex:1;">'
@@ -2291,7 +2432,7 @@ function initSignaturePage() {
 function renderSigDate() {
   const el = document.getElementById('sig-date-text');
   if (!el) return;
-  const today = new Date().toLocaleDateString();
+  const today = laDate();
   const lang = getLang();
   el.textContent = (lang === 'en' ? 'Date: ' : 'Fecha: ') + today;
 }
@@ -2357,7 +2498,7 @@ function clearSig() {
   if (!canvas || !sigCtx) return;
   sigCtx.clearRect(0, 0, canvas.width, canvas.height);
   document.getElementById('sig-placeholder').style.display = '';
-  patchState({ "signature-data": null });
+  patchState({ "signature-data": null, "signature-at": null });
   evaluateNext();
 }
 
@@ -2370,13 +2511,13 @@ function saveSignature() {
 
 function loadSignature() {
   const s = getState();
+  document.getElementById('sig-placeholder').style.display = s["signature-data"] ? 'none' : '';
   if (!s["signature-data"]) return;
   const canvas = document.getElementById('sig-canvas');
   if (!canvas || !sigCtx) return;
   const img = new Image();
   img.onload = () => {
     sigCtx.drawImage(img, 0, 0, canvas.width / 2, canvas.height / 2);
-    document.getElementById('sig-placeholder').style.display = 'none';
   };
   img.src = s["signature-data"];
 }
@@ -2401,9 +2542,12 @@ function renderVerifyList() {
     else if (d.required) items.push({ ok: false, en: d.en + ' (missing)', es: d.es + ' (falta)' });
   });
 
+  items.push(has('ec-none') || has('ec-tell') ? { ok: true, en: 'Emergency contact: answered', es: 'Contacto de emergencia: contestado' } : { ok: false, en: 'Emergency contact (missing)', es: 'Contacto de emergencia (falta)' });
+  items.push(has('read-notices') ? { ok: true, en: 'Notices and pamphlets: read', es: 'Avisos y folletos: leídos' } : { ok: false, en: 'Notices and pamphlets (missing)', es: 'Avisos y folletos (falta)' });
+
   const allAcked = ACK_ITEMS.every(a => has(a.key));
   if (allAcked && has('signature-data')) {
-    items.push({ ok: true, en: 'All ' + ACK_ITEMS.length + ' documents & policies signed (handbook, arbitration, offer, new-hire forms, PTO, WVPP + 5 policies)', es: 'Todos los ' + ACK_ITEMS.length + ' documentos y políticas firmados' });
+    items.push({ ok: true, en: 'All ' + ACK_ITEMS.length + ' documents & policies signed', es: 'Todos los ' + ACK_ITEMS.length + ' documentos y políticas firmados' });
   } else {
     items.push({ ok: false, en: 'Acknowledgments + signature (incomplete)', es: 'Acuses + firma (incompletos)' });
   }
@@ -2420,8 +2564,8 @@ function renderThumbnails() {
   if (!grid) return;
   if (s['purged-at']) {
     grid.innerHTML = '<div style="grid-column:1/-1;padding:14px;background:#f0fdf4;border:1px solid #86efac;border-radius:10px;font-size:12.5px;color:#14532d;">'
-      + '<span lang="en">🔒 Sent on ' + new Date(s['purged-at']).toLocaleString() + '. All photos and your signature were erased from this device for your privacy.</span>'
-      + '<span lang="es">🔒 Enviado el ' + new Date(s['purged-at']).toLocaleString() + '. Todas las fotos y tu firma fueron borradas de este dispositivo por tu privacidad.</span>'
+      + '<span lang="en">🔒 Sent on ' + laTime(s['purged-at']) + '. All photos and your signature were erased from this device for your privacy.</span>'
+      + '<span lang="es">🔒 Enviado el ' + laTime(s['purged-at']) + '. Todas las fotos y tu firma fueron borradas de este dispositivo por tu privacidad.</span>'
       + '</div>';
     return;
   }
@@ -2501,8 +2645,8 @@ function copyCompanyEmail() {
 }
 
 function packetFilename(s) {
-  const safe = (s["hire-name"] || "newhire").replace(/[^a-z0-9]/gi, '-').toLowerCase();
-  return 'new-hire-' + safe + '-' + new Date().toISOString().slice(0, 10) + '.pdf';
+  const safe = (s["hire-name"] || "newhire").normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]/gi, '-').toLowerCase();
+  return 'new-hire-' + safe + '-' + laDay() + '.pdf';
 }
 
 async function submitToManager() {
@@ -2689,7 +2833,7 @@ function purgeSensitiveData() {
   const s = getState();
   const heavy = ['selfie-data','doc-id-front','doc-id-back','doc-ssn','doc-food','doc-tax-forms','signature-data','handbook-signed-pdf'];
   const manifest = {};
-  heavy.forEach(k => { if (s[k]) manifest[k] = true; delete s[k]; });
+  [...heavy, ...CONTACT_KEYS].forEach(k => { if (s[k]) manifest[k] = true; delete s[k]; });
   s['sent-manifest'] = manifest;
   s['purged-at'] = new Date().toISOString();
   setState(s);
@@ -2752,6 +2896,13 @@ function renderManagerTools() {
   const base = location.origin + location.pathname;
   const q = new URLSearchParams(location.search), inHub = q.get('embed') === 'hub' && self !== top;
   if (inHub) { document.documentElement.classList.add('hub'); if (q.get('theme') === 'dark') document.documentElement.classList.add('hub-dark'); }
+  const preStore = q.get('store');
+  if (inHub && window.ResizeObserver) new ResizeObserver(() => parent.postMessage({ nhHeight: Math.ceil(document.querySelector('.container').getBoundingClientRect().bottom) + 16 }, 'https://omc-hub.pages.dev')).observe(document.querySelector('.container'));
+  // A restaurant that closed: say so, and never offer another one in its place.
+  if (preStore && !STORES.some(st => st.id === preStore)) {
+    document.querySelector('.container').innerHTML = '<div class="card info-card"><p style="margin:0;"><b>This restaurant is closed, so there are no new-hire links for it.</b><br>Is someone starting at another restaurant? Choose that one and make the link there. Questions: ask the office.</p></div>';
+    return;
+  }
   // Stores missing §2810.5 wage-notice data (workers' comp carrier, address) are disabled so
   // a manager can't generate a packet with a blank legally-required field for them.
   const storeOpts = STORES.map(st => st.notReady
@@ -2780,17 +2931,15 @@ function renderManagerTools() {
       '</div>' +
     '</div>';
   // Opened from the manager hub (?manager-tools&store=<id>): that store is preselected and locked.
-  const preStore = new URLSearchParams(location.search).get('store');
   const sel = document.getElementById('mt-store'), preOpt = preStore && sel.querySelector('option[value="' + CSS.escape(preStore) + '"]');
   if (preOpt) { sel.value = preStore; sel.disabled = true; if (preOpt.disabled) sel.insertAdjacentHTML('afterend', '<p style="font-size:12.5px;color:#991b1b;margin:6px 0 0;">This store is not ready for hire links yet — ask the office.</p>'); }
-  if (inHub && window.ResizeObserver) new ResizeObserver(() => parent.postMessage({ nhHeight: Math.ceil(document.querySelector('.container').getBoundingClientRect().bottom) + 16 }, 'https://omc-hub.pages.dev')).observe(document.querySelector('.container'));
   window.mtGenerate = function() {
     const st = document.getElementById('mt-store').value;
     if (document.getElementById('mt-store').selectedOptions[0]?.disabled) { alert('This store is not ready for hire links yet — ask the office.'); return; }
     const ro = document.getElementById('mt-role').value;
     const pay = document.getElementById('mt-pay').value;
     // §2810.5 requires the wage notice to show the rate — so a rate is REQUIRED, and it must
-    // not be below the store's city minimum (as of 7/1/2026). Manager can override a below-floor
+    // not be below the store's city minimum (as of 1/1/2027). Manager can override a below-floor
     // rate for a genuine edge case, but must confirm.
     if (!pay) { alert('Pay rate is required — the Wage Theft Prevention Notice (Labor Code 2810.5) must show it. Enter the hourly rate.'); return; }
     const payNum = parseFloat(pay);
@@ -2845,6 +2994,17 @@ function init() {
   const s = getState();
   if (s.lang) setLang(s.lang);
 
+  // An old link of a restaurant that closed (or a link that was cut off): no forms, only whom to ask.
+  if (hasManagerLink && !STORES.some(x => x.id === s['mgr_store'])) {
+    const card = document.getElementById('no-link-warn');
+    document.getElementById('wizard').hidden = true;
+    card.hidden = false; card.className = 'card info-card';
+    card.innerHTML = '<h2 lang="en">This link does not work any more</h2><h2 lang="es">Este enlace ya no funciona</h2>'
+      + '<p lang="en">The restaurant in this link is closed. Please ask your manager what to do next. If you are starting at another restaurant, your manager can send you a new link.</p>'
+      + '<p lang="es">El restaurante de este enlace está cerrado. Por favor, pregúntale a tu gerente qué hacer. Si vas a empezar en otro restaurante, tu gerente puede enviarte un enlace nuevo.</p>';
+    return;
+  }
+
   const ce = document.getElementById('company-email-display');
   if (ce) ce.textContent = COMPANY_EMAIL;
 
@@ -2867,7 +3027,7 @@ function init() {
 
   // Start date cannot be in the past (new hires occasionally typo last week's date).
   const sd = document.getElementById('hire-startdate');
-  if (sd) sd.min = new Date().toISOString().slice(0, 10);
+  if (sd) sd.min = laDay();
 
   loadInputs();
   bindInputs();
@@ -2875,7 +3035,9 @@ function init() {
   renderTopAndHero();
   renderDocCards();
 
-  showPage(getCurrentPage());
+  // A phone that began with the older page (it had no contact step) goes there first; nothing it has is lost.
+  const at = getCurrentPage();
+  showPage(s['purged-at'] ? TOTAL_PAGES : at > 2 && !contactDone(s) ? (contactNamed(s) ? 3 : 2) : at);
 }
 
 document.addEventListener('DOMContentLoaded', init);
